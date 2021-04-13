@@ -3,6 +3,8 @@
 
 Voor project tech ben ik deze week gestart met het maken van een Octocat. Vervolgens kreeg ik de opdracht op uit te zoeken hoe GIT en Github werkt. Omdat ik Github nu al een tijdje gebruik heb ik hier minder tijd aan besteed dan moest, omdat ik het meeste al begrijp. Dingen zoals het maken van een github repo, commits maken en code pushen kan ik, dus dat deel heb ik snel doorgelezen. Ik vind sowieso alles op Github best vanzelfsprekend en als ik vast loop is dit makkelijk te googelen. [Deze website](https://guides.github.com/introduction/flow/) vind ik wel erg informatief, want het was voor mij nog een beetje onduidelijk wat alle termen zoals branches en pull requests waren.
 
+Dankzij de uitleg bij het huiswerk heb ik nu ook een license toegevoegd aan mijn repository, altijd handig! Ik heb daardoor ook mijn eerste pull request en merge uitgevoerd. 
+
 # Backend
 ### Wat heb ik gedaan?
 
