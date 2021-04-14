@@ -5,6 +5,8 @@ Voor project tech ben ik deze week gestart met het maken van een Octocat. Vervol
 
 Dankzij de uitleg bij het huiswerk heb ik nu ook een license toegevoegd aan mijn repository, altijd handig! Ik heb daardoor ook mijn eerste pull request en merge uitgevoerd. Vervolgens heb ik een terminal opdracht uitgevoerd. Dit ging best soepel, dus ik denk dat ik de basics wel door heb. 
 
+![my octocat](./images/octocat.PNG)
+
 # Backend
 ### Wat heb ik gedaan?
 
