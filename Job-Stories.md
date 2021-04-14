@@ -9,7 +9,7 @@ Template: **Wanneer ik** ... **dan wil ik** ... **zodat** ...
 * **Wanneer ik** een hond like **dan wil ik** dat het tussen mijn lijst komt **zodat** ik het terug kan vinden.
 * **Wanneer ik** iets ongepast zie **dan wil ik** het aangeven **zodat** een moderator er iets aan kan doen.
 
-### gekozen Job Story:
+### Gekozen Job Story:
 
 Ik ga de volgende Job Story uitwerken:
 * **Wanneer ik** een hond like **dan wil ik** dat het tussen mijn lijst komt **zodat** ik het terug kan vinden.
