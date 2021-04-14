@@ -1,0 +1,31 @@
+## Concept
+* [Ideas & Concept](https://github.com/samanthavz/project-tech/wiki/Concept)
+* [Job Stories](https://github.com/samanthavz/project-tech/wiki/Job-Stories)
+* [Requirements](https://github.com/samanthavz/project-tech/wiki/Requirements)
+* [Interface]()
+* [Design & Styling]()
+
+## Configuration
+* [Version Control]()
+* [Text Editor]()
+* [Command Line]()
+* [Coding standards]()
+* [Linters]()
+* [Deployment]()
+
+## Server-side
+* [Templating engine]()
+* [Database structure]()
+## Client-side
+* [JavaScript concepts]()
+* [Component]()
+
+## Meta 
+* [Feedback]()
+* [Progress]()
+* [Resources]()
+
+## Weekly recap
+* [Week 1](https://github.com/samanthavz/project-tech/wiki/Week-1)
+* [Week 2]()
+* [Week 3]()
