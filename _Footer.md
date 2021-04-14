@@ -1,1 +1,1 @@
-Blok Tech - Samantha van Zandwijk - tech 4b
+Blok Tech - Samantha van Zandwijk - klas tech 4b
