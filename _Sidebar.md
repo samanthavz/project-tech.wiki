@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/samanthavz/project-tech/wiki/Concept)
 * [Job Stories](https://github.com/samanthavz/project-tech/wiki/Job-Stories)
 * [Requirements](https://github.com/samanthavz/project-tech/wiki/Requirements)
-* [Interface]()
+* [Interface](./Interface)
 * [Design & Styling]()
 
 ## Weekly recap
