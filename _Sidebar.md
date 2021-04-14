@@ -5,6 +5,11 @@
 * [Interface]()
 * [Design & Styling]()
 
+## Weekly recap
+* [Week 1](https://github.com/samanthavz/project-tech/wiki/Week-1)
+* [Week 2]()
+* [Week 3]()
+
 ## Configuration
 * [Version Control]()
 * [Text Editor]()
@@ -24,8 +29,3 @@
 * [Feedback]()
 * [Progress]()
 * [Resources]()
-
-## Weekly recap
-* [Week 1](https://github.com/samanthavz/project-tech/wiki/Week-1)
-* [Week 2]()
-* [Week 3]()

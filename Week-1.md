@@ -5,7 +5,13 @@ Voor project tech ben ik deze week gestart met het maken van een Octocat. Vervol
 
 Dankzij de uitleg bij het huiswerk heb ik nu ook een license toegevoegd aan mijn repository, altijd handig! Ik heb daardoor ook mijn eerste pull request en merge uitgevoerd. Vervolgens heb ik een terminal opdracht uitgevoerd. Dit ging best soepel, dus ik denk dat ik de basics wel door heb. 
 
-![my octocat](./images/octocat.PNG)
+Als laatst ben ik deze week begonnen met het uitwerken van mijn concept, Job Stories en requirements. Deze zijn allemaal te vinden via mijn sidebar. Het concept begint zich nu een beetje te vormen en ik heb al een leuk idee voor een matching app.
+
+### Wat heb ik geleerd?
+
+1. Ik weet redelijk goed hoe Github en Git in elkaar zitten.
+2. Ik weet hoe ik de terminal gebruik. Ik kan door mijn bestanden zoeken, bestanden verwijderen/aanmaken, code pushen via de terminal etc.
+3. Ik snap hoe de wiki op github werkt en kan hier mee aan de slag.
 
 # Backend
 ### Wat heb ik gedaan?
@@ -17,6 +23,7 @@ De eerste week heb ik voor het vak backend mijn boilerplate opgezet. Ik heb daar
 1. Als je packages hebt gedownload kan je via "require" functies ophalen uit die packages en vervolgens gebruiken in je code.
 2. dependencies kan je installeren om te gebruiken in je code, dev dependencies kan je gebruiken tijdens het developen van je website/applicatie.
 3. global dependencies kan je altijd gebruiken in je terminal bij verschillende applicaties, local dependencies kan je alleen gebruiken binnen je applicatie waar je het geinstalleerd hebt.
-What tasks can you run with npm run scripts?
 4. met npm run scripts kan je custom commandos maken om vervolgens in je terminal te gebruiken.
 5. localhost is een speciaal ip adress wat alleen op een pc beschikbaar is en niet daarbuiten. Een domeinadres leidt naar een publieke server waar iedereen naar toe kan voor een website.
+
+![my octocat](./images/octocat.PNG)
