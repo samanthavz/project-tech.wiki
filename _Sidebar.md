@@ -11,7 +11,7 @@
 * [Week 3]()
 
 ## Frontend
-* [Progressive Enhancement](./Progressive-Enhancement.md)
+* [Progressive Enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement)
 
 ## Configuration
 * [Version Control]()
