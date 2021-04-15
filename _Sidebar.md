@@ -10,6 +10,9 @@
 * [Week 2]()
 * [Week 3]()
 
+## Frontend
+* [Progressive Enhancement](./Progressive-Enhancement.md)
+
 ## Configuration
 * [Version Control]()
 * [Text Editor]()
