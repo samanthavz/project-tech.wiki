@@ -7,6 +7,11 @@ Zodra ik een beter beeld heb over het hele concept/idee zal ik deze pagina aanvu
 
 ![gif of a funny dog](https://media.giphy.com/media/1d7F9xyq6j7C1ojbC5/giphy.gif)
 
+### Bronvermelding
+
+1. Afbeelding: 
+MOODMAN. (z.d.). [Gif van een hond]. GIPHY. https://media.giphy.com/media/1d7F9xyq6j7C1ojbC5/giphy.gif
+
 
 
 
