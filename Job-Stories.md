@@ -14,7 +14,7 @@ Template: **Wanneer ik** ... **dan wil ik** ... **zodat** ...
 Ik ga de volgende Job Story uitwerken:
 * **Wanneer ik** een hond like **dan wil ik** dat het tussen mijn lijst komt **zodat** ik het terug kan vinden.
 
-Ik denk namelijk dat dit een belangrijke feature is van de app, want het draait natuurlijk op het liken of disliken van een hond (hoe gemeen dit ook klinkt). Zodra een baasje een hond liked, moet het dus ergens in een lijst komen te staan waar je het makkelijk terug vindt. [Via deze link](https://github.com/samanthavz/project-tech/wiki/Requirements) word je doorgestuurd naar de requirements die ik heb opgesteld voor deze Job Story.
+Ik denk namelijk dat dit een belangrijke feature is van de app, want het draait natuurlijk om het liken of disliken van een hond (hoe gemeen dit ook klinkt). Zodra een baasje een hond liked, moet het dus ergens in een lijst komen te staan waar je het makkelijk terug vindt. [Via deze link](https://github.com/samanthavz/project-tech/wiki/Requirements) word je doorgestuurd naar de requirements die ik heb opgesteld voor deze Job Story.
 
 ![Job story template](./images/jobstory.png)
 
