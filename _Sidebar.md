@@ -7,7 +7,7 @@
 
 ## Weekly recap
 * [Week 1](https://github.com/samanthavz/project-tech/wiki/Week-1)
-* [Week 2]()
+* [Week 2](https://github.com/samanthavz/project-tech/wiki/week-2)
 * [Week 3]()
 
 ## Frontend
