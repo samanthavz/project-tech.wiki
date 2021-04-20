@@ -26,4 +26,15 @@ De eerste week heb ik voor het vak backend mijn boilerplate opgezet. Ik heb daar
 4. met npm run scripts kan je custom commandos maken om vervolgens in je terminal te gebruiken.
 5. localhost is een speciaal ip adress wat alleen op een pc beschikbaar is en niet daarbuiten. Een domeinadres leidt naar een publieke server waar iedereen naar toe kan voor een website.
 
+# Frontend
+### Wat heb ik gedaan?
+
+Deze week kregen we de opdracht om 3 hoofdstukken te lezen en samen te vatten in 300 woorden per hoofdstuk. Ik ben er deze week aan begonnen, maar ik ben niet zo'n fan van lezen dus ik ben niet heel ver gekomen. Volgende week ga ik hier mee verder.
+
+Daarnaast heb ik wel een stukje in mijn wiki gezet over [progressive enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement).
+
+### wat heb ik geleerd?
+1. Progressive enhancement is een werkwijze waarmee je ervoor zorgt dat je website voor iedereen toegankelijk is, met of zonder javascript/css.
+
+
 ![my octocat](./images/octocat.PNG)
