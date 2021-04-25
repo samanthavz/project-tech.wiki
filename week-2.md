@@ -1,8 +1,15 @@
 # Project-tech
 
 ### Wat heb ik gedaan?
+
+Voor project tech moesten we deze week leren over markdown, maar ik begrijp markdown al redelijk goed dus heb mij er niet heel erg in verdiept. Wel heb ik mijn readme.md wat aangevuld met installatie instructie en license informatie. Het git it deel heb ik overgeslagen, want ik werk sinds internetstandaarden met git en ik weet nu een beetje wat wel goed voor mij werkt en wat niet.
+
+Verder was de opdracht om te beginnen met html/css, maar omdat ik natuurlijk eerst gewend moest raken aan mijn gekozen templating engine, [pug](https://pugjs.org/api/getting-started.html), heb ik daar deze week de meeste tijd aan besteed. Alles staat nu als het goed is klaar om te beginnen aan de html/css, dus dat is ook wat ik aankomende dagen ga doen.
 ### Wat heb ik geleerd?
 
+1. Hoe de templating engine [pug](https://pugjs.org/api/getting-started.html) werkt.
+2. Hoe je HTML met pug schrijft.
+3. Wat je allemaal in je readme.md kan zetten: beschrijving, license, installatie, contributers, gebruikte packages, contact, conceptfoto's etc.
 # Backend
 
 ### Wat heb ik gedaan?
@@ -20,4 +27,7 @@ Vervolgens heb ik een templating engine geïnstalleerd: [pug](https://pugjs.org/
 # Frontend
 
 ### Wat heb ik gedaan?
+
+Deze week moesten we opnieuw een paar hoofdstukken lezen, dus dat is het eerste wat ik heb gedaan.
+
 ### wat heb ik geleerd?
