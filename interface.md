@@ -4,14 +4,18 @@ Om het idee wat ik heb te visualizeren heb ik een Wireframe gemaakt om een beeld
 
 ## MeFi Wireframe
 
+Dit is een ruwe schets van hoe ik het ongeveer voor ogen heb. Dit is dus gebaseerd op mijn gekozen functionaliteit. Via het honden icoontje onderaan kan je naar een lijst gaan met alle gelikete honden.
+
 ![mefi wireframe](./images/wireflowlofi-01.png)
 
 ## HiFi Wireframe
 
-<img src="./images/hifi1.png" alt="hifi wireframe" width="200"/>
-<img src="./images/hifi2.png" alt="hifi wireframe" width="200"/>
+Hier zie je de HiFi versie. Voor een uitgebreide uitleg, ga naar [Design & Styling]()
+
+<!-- <img src="./images/hifi1.png" alt="hifi wireframe" width="200"/>
+<img src="./images/hifi2.png" alt="hifi wireframe" width="200"/> -->
 <img src="./images/hifi3.png" alt="hifi wireframe" width="200"/>
-<img src="./images/hifi4.png" alt="hifi wireframe" width="200"/>
+<!-- <img src="./images/hifi4.png" alt="hifi wireframe" width="200"/> -->
 <img src="./images/hifi5.png" alt="hifi wireframe" width="200"/>
 
 ---
