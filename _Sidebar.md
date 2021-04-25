@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/samanthavz/project-tech/wiki/Job-Stories)
 * [Requirements](https://github.com/samanthavz/project-tech/wiki/Requirements)
 * [Interface](https://github.com/samanthavz/project-tech/wiki/Interface)
-* [Design & Styling]()
+* [Design & Styling](https://github.com/samanthavz/project-tech/wiki/design)
 
 ## Weekly recap
 * [Week 1](https://github.com/samanthavz/project-tech/wiki/Week-1)

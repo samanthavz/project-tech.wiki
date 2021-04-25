@@ -10,7 +10,7 @@ Dit is een ruwe schets van hoe ik het ongeveer voor ogen heb. Dit is dus gebasee
 
 ## HiFi Wireframe
 
-Hier zie je de HiFi versie. Voor een uitgebreide uitleg, ga naar [Design & Styling]()
+Hier zie je de HiFi versie. Voor een uitgebreide uitleg, ga naar [Design & Styling](https://github.com/samanthavz/project-tech/wiki/design)
 
 <!-- <img src="./images/hifi1.png" alt="hifi wireframe" width="200"/>
 <img src="./images/hifi2.png" alt="hifi wireframe" width="200"/> -->
