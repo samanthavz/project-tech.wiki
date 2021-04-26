@@ -20,7 +20,7 @@ We gaan beginnen met de basis: HTML. Ik laat in een schets hieronder zien hoe di
 <img src="./images/codeplan3.PNG" alt="code van matches.pug"/>
 
 
-Voordat er vragen komen, heb ik er al een paar beantwoord:
+### Voordat er vragen komen, heb ik er al een paar beantwoord:
 #### 1. Hoe kan dit werken zonder JavaScript?
 Ik ga gebruik maken van een database en Node.js (server side). Er is een grote database met alle geregistreerde honden. Wanneer jij op de button klikt, wordt de data van die hond doorgestuurd naar een andere array. In die array komen dus alle honden te staan die jij liked. De informatie per hond zit erbij opgeslagen als data. Als jij vervolgens naar "matches" gaat, zie je in een lijst al deze honden staan. 
 
