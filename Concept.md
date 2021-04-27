@@ -1,5 +1,6 @@
 # ✨ Het Concept ✨
 
+<!-- TODO: mindmap toevoegen -->
 
 Het concept van mijn matching app is een tinder voor honden en baasjes. Honden die in het asiel zitten en geen baasje kunnen vinden worden toegevoegd aan de app via een medewerker van het asiel. Baasjes die op zoek zijn naar een hond kunnen dan via deze app gaan swipen om zo hun hond te vinden.
 
@@ -12,7 +13,7 @@ Om een hond te liken kan je hem/haar een bot geven. Om een hond te disliken swip
 
 ### Bronvermelding
 
-1. Afbeelding: 
+* Afbeelding: 
 MOODMAN. (z.d.). [Gif van een hond]. GIPHY. https://media.giphy.com/media/1d7F9xyq6j7C1ojbC5/giphy.gif
 
 

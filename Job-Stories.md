@@ -22,5 +22,5 @@ ___
 
 ### Bronvermelding
 
-1. Afbeelding: 
+* Afbeelding: 
 Klement, A. (2013, 13 november). [Job story template]. JTBD.info. https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
