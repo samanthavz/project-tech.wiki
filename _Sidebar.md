@@ -25,7 +25,7 @@
 * [Deployment]()
 
 ## Server-side
-* [Templating engine]()
+* [Templating engine](https://github.com/samanthavz/project-tech/wiki/Templating)
 * [Database structure]()
 ## Client-side
 * [JavaScript concepts]()
