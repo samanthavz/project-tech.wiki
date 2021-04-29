@@ -5,6 +5,7 @@ Zoals bij [Ideas & Concept](https://github.com/samanthavz/project-tech/wiki/Conc
 <!-- TODO: inspo foto's erin zetten -->
 
 ## Het design
+
 Hieronder zie je het design voor de app:
 
 <img src="./images/hifi1.png" alt="hifi wireframe" width="250"/>
@@ -15,10 +16,9 @@ Hieronder zie je het design voor de app:
 
 ### Bronvermelding
 
-* [Picture of a dog]. (z.d.). youtube. https://www.youtube.com/watch?v=D9WavOqNy6Y
-* [Picture of a dog]. (z.d.-a). pinterest. https://nl.pinterest.com/pin/233131718181784422/
-* [Picture of a dog]. (z.d.-b). cheezburger. https://icanhas.cheezburger.com/dogs/tag/angry
-* [Picture of a dog]. (z.d.). Readers Digest. https://www.rd.com/list/funny-dog-photos/
-* [Picture of a dog]. (z.d.). dreamstime. https://nl.dreamstime.com/funny-golden-labrador-recovery-dog-die-op-een-rode-bril-kijkt-studio-opname-portret-van-schattig-huisdier-dier-achtergrond-puppy-image157066342
-* Wolna, M. (z.d.). [Interface design]. glassmorphism. https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass
-
+- [Picture of a dog]. (z.d.). youtube. https://www.youtube.com/watch?v=D9WavOqNy6Y
+- [Picture of a dog]. (z.d.-a). pinterest. https://nl.pinterest.com/pin/233131718181784422/
+- [Picture of a dog]. (z.d.-b). cheezburger. https://icanhas.cheezburger.com/dogs/tag/angry
+- [Picture of a dog]. (z.d.). Readers Digest. https://www.rd.com/list/funny-dog-photos/
+- [Picture of a dog]. (z.d.). dreamstime. https://nl.dreamstime.com/funny-golden-labrador-recovery-dog-die-op-een-rode-bril-kijkt-studio-opname-portret-van-schattig-huisdier-dier-achtergrond-puppy-image157066342
+- Wolna, M. (z.d.). [Interface design]. glassmorphism. https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass

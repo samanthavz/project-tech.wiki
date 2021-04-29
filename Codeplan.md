@@ -12,28 +12,33 @@ We gaan beginnen met de basis: HTML. Ik laat in een schets hieronder zien hoe di
 ### Afbeeldingen van geschreven code:
 
 #### Template.pug, gebruikt als template voor home en matches. Er staat een include naar een js file, maar die wordt niet gebruikt (alvast ingezet om te testen of het linken werkt):
+
 <img src="./images/codeplan5.PNG" alt="code van template.pug"/>
 
-
 #### Home.pug en Matches.pug:
+
 <img src="./images/codeplan4.PNG" alt="code van home.pug"/>
 <img src="./images/codeplan3.PNG" alt="code van matches.pug"/>
 
-
 ### Voordat er vragen komen, heb ik er al een paar beantwoord:
+
 #### 1. Hoe kan dit werken zonder JavaScript?
-Ik ga gebruik maken van een database en Node.js (server side). Er is een grote database met alle geregistreerde honden. Wanneer jij op de button klikt, wordt de data van die hond doorgestuurd naar een andere array. In die array komen dus alle honden te staan die jij liked. De informatie per hond zit erbij opgeslagen als data. Als jij vervolgens naar "matches" gaat, zie je in een lijst al deze honden staan. 
+
+Ik ga gebruik maken van een database en Node.js (server side). Er is een grote database met alle geregistreerde honden. Wanneer jij op de button klikt, wordt de data van die hond doorgestuurd naar een andere array. In die array komen dus alle honden te staan die jij liked. De informatie per hond zit erbij opgeslagen als data. Als jij vervolgens naar "matches" gaat, zie je in een lijst al deze honden staan.
 
 #### 2. Waarom gebruik ik zo veel divjes?
-Omdat ik ze nodig heb voor styling. Je zult zien dat ik veel containers heb in mijn styling en ik ga veel werken met ```flexbox``` om alles goed naast/onder elkaar te krijgen.  Daardoor vind ik het fijn om met veel div's te werken en vaak hebben ze ook geen betere vervanger, omdat het dus voor styling bedoelt is.
+
+Omdat ik ze nodig heb voor styling. Je zult zien dat ik veel containers heb in mijn styling en ik ga veel werken met `flexbox` om alles goed naast/onder elkaar te krijgen. Daardoor vind ik het fijn om met veel div's te werken en vaak hebben ze ook geen betere vervanger, omdat het dus voor styling bedoelt is.
 
 #### 3. Waarom gebruik ik soms een link en soms een button?
+
 Ik gebruik een button wanneer het klikken voor verandering moet zorgen in de code/backend. Ik gebruik een link element als het doorlinkt naar een andere pagina of niks beïnvloedt.
 
 ---
 
 ## 🌿 Stap 2: CSS
-Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthetisch beter gaat uit zien. Wat functionaliteit betreft, gaat er niks veranderen. Ik wil vooral veel gebruik gaan maken van ```flexbox```. Met behulp van ```position``` kan ik tekst over een image krijgen. Daarnaast zal ik een font toevoegen en kleuren/borders hier en daar aanpassen. Ook ga ik er voor zorgen dat de app responsive wordt, hoewel mijn focus op mobile ligt. Bij het design ben ik geinspireerd door [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass) en zal er ongeveer zo uit komen te zien:
+
+Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthetisch beter gaat uit zien. Wat functionaliteit betreft, gaat er niks veranderen. Ik wil vooral veel gebruik gaan maken van `flexbox`. Met behulp van `position` kan ik tekst over een image krijgen. Daarnaast zal ik een font toevoegen en kleuren/borders hier en daar aanpassen. Ook ga ik er voor zorgen dat de app responsive wordt, hoewel mijn focus op mobile ligt. Bij het design ben ik geinspireerd door [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass) en zal er ongeveer zo uit komen te zien:
 
 <img src="./images/hifi3.png" alt="hifi wireframe" width="400"/>
 <img src="./images/hifi5.png" alt="hifi wireframe" width="400"/>
@@ -41,8 +46,8 @@ Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthet
 ---
 
 ## 🌳 Stap 3: JavaScript
-Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScript, is het natuurlijk veel leuker om het botje naar een hond te slepen ipv er alleen op te klikken. Als je een hond wilt disliken, moet je het kaartje ook kunnen wegslepen. Dit soort details zal ik toe gaan voegen met JavaScript. Dit zal ik gaan doen met behulp van event handlers. Ik ga er vanuit dat deze code al lang voor mij is geschreven, dus ik ga hiervoor ook opzoek naar een drag and drop package.
 
+Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScript, is het natuurlijk veel leuker om het botje naar een hond te slepen ipv er alleen op te klikken. Als je een hond wilt disliken, moet je het kaartje ook kunnen wegslepen. Dit soort details zal ik toe gaan voegen met JavaScript. Dit zal ik gaan doen met behulp van event handlers. Ik ga er vanuit dat deze code al lang voor mij is geschreven, dus ik ga hiervoor ook opzoek naar een drag and drop package.
 
 <!-- TODO: flowchart -->
 
@@ -50,5 +55,5 @@ Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScr
 
 ### Bronvermelding
 
-* Afbeelding: 
-Noh, G. (z.d.). [Picture of drag and drop]. marvel. https://marvelapp.com/blog/drag-drop-design-systems/
+- Afbeelding:
+  Noh, G. (z.d.). [Picture of drag and drop]. marvel. https://marvelapp.com/blog/drag-drop-design-systems/
