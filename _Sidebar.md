@@ -24,7 +24,7 @@
 - [Text Editor](https://github.com/samanthavz/project-tech/wiki/Text-Editor)
 - [Command Line]()
 - [Coding standards]()
-- [Linters]()
+- [Linters](https://github.com/samanthavz/project-tech/wiki/Linters)
 - [Deployment]()
 
 ## Server-side
