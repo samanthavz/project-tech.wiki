@@ -14,7 +14,7 @@ Hieronder zie je het design voor de app:
 
 ## Inspo
 
-Mijn inspiratie komt vooral van [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass). Ik zag dit een aantal keer langskomen op youtube en vond het een professionele maar toch speelse look hebben en dat is ook een beetje zoek voor mijn app. Voor het chat gedeelte ben ik vooral geinspireerd door het desing van Tinder. Hoewel het hele concept geïnspireerd is door tinder, probeer ik het niet al te veel over te nemen.
+Mijn inspiratie komt vooral van [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass). Ik zag dit een aantal keer langskomen op youtube en vond het een professionele maar toch speelse look hebben en dat is ook een beetje zoek voor mijn app. Voor het chat gedeelte ben ik vooral geinspireerd door het design van Tinder. Hoewel het hele concept geïnspireerd is door tinder, probeer ik het niet al te veel over te nemen.
 
 <img src="./images/inspo.PNG" alt="picture of tinder design" width="600"/>
 
