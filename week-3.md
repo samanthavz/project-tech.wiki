@@ -4,7 +4,7 @@
 
 Deze week ben ik aan de slag gegaan met mijn code editor. Zo heb ik wat extensies geïnstalleerd en geleerd over linters/formatters. Ik heb vervolgens mijn wiki aangevuld en nieuwe pages toegevoegd zoals [Text Editor](https://github.com/samanthavz/project-tech/wiki/Text-Editor) en [Linters](https://github.com/samanthavz/project-tech/wiki/Text-Editor). Ik heb ook een run script gemaakt voor ESLint, zodat wanneer ik samen ga werken met anderen ik alvast weet hoe we makkelijk één linter kunnen volgen.
 
-Het was deze week optioneel om je te verdiepen in build tools, maar omdat ik toch al best wel voorloop op het huiswerk ga ik mij verdiepen in [SASS](https://sass-lang.com/). Hoewel ik al wat CSS heb geschreven ben ik wel van plan om dit om te schrijven in SCSS.
+Het was deze week optioneel om je te verdiepen in build tools. Ik ben redelijk geinteresseerd in [SASS](https://sass-lang.com/). Alleen weet ik niet zeker of ik mijn geschreven css nu nog wil omzetten in sass. Ik moet namelijk in de vakantie best veel tijd besteden aan het bouwen van mijn app en ik wil niet veel tijd kwijt zijn aan het omschrijven van mijn css naar sass. Ik heb wel gehoord over github actions, wat ervoor zorgt dat je de code die je naar github pusht automatisch online kan zetten op een server. Dit lijkt mij erg handig want dan hoef je niet alles handmatig te vervangen in bijvoorbeeld filezilla. Omdat we onze website nog niet online hebben staat wil ik me hier pas in verdiepen zodra ik aan het eind nog tijd over heb.
 
 Als laatste heb ik mijn wiki hier en daar verbeterd en ben ik verder gegaan met het bouwen van mijn functionaliteit.
 

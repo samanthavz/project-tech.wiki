@@ -10,6 +10,7 @@ Om de ervaring van het schrijven van je code optimaal te maken, kan je extensies
 - Prettier. Dit is een formatter. Ik heb nooit formatters gebruikt, maar het leek mij toch wel slim om er een te installen, zodat ik zeker weet dat mijn code goed geschreven is (zonder rare spaties). Aangezien prettier goed samengaat met ESLint heb ik daar voor gekozen.
 - Color Themes. Ik heb er meerdere geinstalleerd, want ik kon niet kiezen :) Ik gebruik momenteel (Night Owl)[https://marketplace.visualstudio.com/items?itemName=sdras.night-owl]
 - Bracket Pair Colorizer. Omdat ik altijd 2 uur aan het zoeken ben welke bracket bij welke hoort, heb ik dit geinstalleerd. Het zorgt ervoor dat bracket pairs dezelfde kleur krijgen, zodat je makkelijk kan zien waar je functie bijvoorbeeld wordt afgesloten.
+- Todo tree. Ik zag iemand anders dit gebruiken om TODOs te highlighten in zijn code, en aangezien ik ook af en toe TODOs in mijn code schrijf vind ik dit erg handig.
 
 Via settings.json kan je ook van alles aanpassen in je code editor. Hierbij heb ik het volgende toegevoegd:
 
