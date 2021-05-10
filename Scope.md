@@ -26,7 +26,7 @@ Een function is ook een scope. In dit geval is het een scope voor ```let```, ```
 
 Het lijkt allemaal best simpel, maar je kan het natuurlijk zo lastig maken als je wilt. Zo kan je ook scopes nesten. Hieronder is een voorbeeld van eigen geschreven code die laat zien wanneer een ```console.log``` wel/niet werkt.
 
-![picture of a cake with layers](./images/scope.PNG)
+![code example of scope](./images/scope.PNG)
 
 
 ---
