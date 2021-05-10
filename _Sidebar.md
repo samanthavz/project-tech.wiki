@@ -18,7 +18,7 @@
 - [Codeplan](https://github.com/samanthavz/project-tech/wiki/Codeplan)
 - [Progressive Enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement)
 - [Scope](https://github.com/samanthavz/project-tech/wiki/Scope)
-- [Context]()
+- [Context](https://github.com/samanthavz/project-tech/wiki/Context)
 
 ## Configuration
 
