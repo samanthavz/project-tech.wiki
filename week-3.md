@@ -19,7 +19,16 @@ Als laatste heb ik mijn wiki hier en daar verbeterd en ben ik verder gegaan met 
 
 ### Wat heb ik gedaan?
 
+Deze week (weken) ben ik bezig geweest met het connecten van mijn database en het laten werken van mijn form. Het eerste ging niet erg makkelijk, ik heb namelijk uiteindelijk ook hulp moeten vragen. Het aanmaken van een account, cluster, database en user ging allemaal vanzelfsprekend. De connection ging niet zo makkelijk. Ik heb in teams helemaal omhoog gescrold voor de fix (die heel makkelijk bleek te zijn, namelijk je user verwijderen en weer aanmaken). Ik weet niet zeker of dit huiswerk was, maar bij het linken van mijn database met mijn server ging het niet heel makkelijk. Misschien krijgen we hier nog les over en ben ik al perongeluk verder gegaan.
+
+Het laten werken van mijn form is gelukt, en als het goed is werkt alles nu! Het is nu de bedoeling dat ik alle css en frontend js ga schrijven, want dat is nu nog het meeste werk.
+
 ### Wat heb ik geleerd?
+
+- Hoe een form werkt met `GET` en `POST` (in mijn geval ben ik bezig geweest met `POST`).
+- Hoe je een database opzet en connect met je server via de shell.
+- Hoe MongoDB werkt.
+- Hoe handig het is om bij teams even omhoog te scrollen, aangezien daar veel vragen al gesteld zijn.
 
 # Frontend
 

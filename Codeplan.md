@@ -43,13 +43,15 @@ Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthet
 <img src="./images/hifi3.png" alt="hifi wireframe" width="400"/>
 <img src="./images/hifi5.png" alt="hifi wireframe" width="400"/>
 
+<!-- TODO: foto's van je css erin -->
+
 ---
 
 ## 🌳 Stap 3: JavaScript
 
 Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScript, is het natuurlijk veel leuker om het botje naar een hond te slepen ipv er alleen op te klikken. Als je een hond wilt disliken, moet je het kaartje ook kunnen wegslepen. Dit soort details zal ik toe gaan voegen met JavaScript. Dit zal ik gaan doen met behulp van event handlers. Ik ga er vanuit dat deze code al lang voor mij is geschreven, dus ik ga hiervoor ook opzoek naar een drag and drop package.
 
-<!-- TODO: flowchart -->
+<!-- TODO: flowchart, foto's van js laten zien -->
 
 <img src="./images/codeplan6.PNG" alt="drag and drop" height="400"/>
 

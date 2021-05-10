@@ -15,8 +15,9 @@
 
 ## Frontend
 
-- [Progressive Enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement)
 - [Codeplan](https://github.com/samanthavz/project-tech/wiki/Codeplan)
+- [Progressive Enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement)
+- [Scope]()
 
 ## Configuration
 

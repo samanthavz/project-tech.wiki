@@ -23,3 +23,5 @@ Via settings.json kan je ook van alles aanpassen in je code editor. Hierbij heb 
 Zie hieronder mijn code editor:
 
 <img src="./images/codeEditor.PNG" alt="picture of my code editor" width="400"/>
+
+<!-- TODO: meer foto's van settings.json, CLI aanpassen -->
