@@ -2,7 +2,7 @@
 
 Nu dat we meer weten over [Scope](https://github.com/samanthavz/project-tech/wiki/Scope), kunnen we verder gaan op context. Vaak worden deze twee ook door elkaar gehaald, maar het zijn toch echt twee verschillende termen. Scope is function-based, dus toegang binnen een functie. Context daarintegen is object-based. Dit betekent dat het een waarde is van een object. Met ```this``` wijs je die code aan een object. Dit klinkt allemaal heel erg vaak, maar de context wordt dus bepaald door hoe een functie wordt aangeroepen.
 
-Stel je hebt een functie waarin je een console.log hebt staan en je roept deze functie aan in de global scope. De context van de outer scope is ```window```.  Als je deze functie wil aanroepen kan je het zien als ```window.functionName()```. Aangezien dit vaak vanzelfsprekend is zou je ```window``` dus kunnen weghalen. Als je deze functie zou aanroepen d.m.v. een event listener, verandert de context naar het element waar die eventlistener op staat en zou je ```this``` kunnen gebruiken.
+Stel je hebt een functie waarin je een console.log hebt staan en je roept deze functie aan in de global scope. De context van de global scope is ```window```.  Als je deze functie wil aanroepen kan je het zien als ```window.functionName()```. Aangezien dit vaak vanzelfsprekend is zou je ```window``` dus kunnen weghalen. Als je deze functie zou aanroepen d.m.v. een event listener, verandert de context naar het element waar die eventlistener op staat en zou je ```this``` kunnen gebruiken.
 
 Ik ga dit voorbeeld ook duidelijker maken met een stukje code:
 ```
