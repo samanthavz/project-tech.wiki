@@ -34,4 +34,10 @@ Het laten werken van mijn form is gelukt, en als het goed is werkt alles nu! Het
 
 ### Wat heb ik gedaan?
 
+In week 3 heb ik een stukje in mijn wiki geschreven over scope en context. Vooral context was redelijk vaag in het begin, maar na veel leeswerk begrijp ik het nu. Verder heb ik weer een hoofdstuk samengevat (hoofdstuk 5) en heb de samenvatting in een issue gezet. Ik ben ook verder gegaan met de CSS die nu zo goed als af is. Ik kan nu beginnen aan de JavaScript.
+
 ### wat heb ik geleerd?
+
+- Theorie over scope
+- Theorie over context
+- Theorie over higher-order functions
