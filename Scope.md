@@ -8,7 +8,7 @@ Om het kort samen te vatten beheert het de toegankelijkheid van een variabele. M
 
 Zie hieronder een voorbeeld:
 
-```
+```js
 if (true) {
   const message = 'Hello';
   console.log(message); // werkt

@@ -14,9 +14,14 @@ Om de ervaring van het schrijven van je code optimaal te maken, kan je extensies
 
 Via settings.json kan je ook van alles aanpassen in je code editor. Hierbij heb ik het volgende toegevoegd:
 
-- highlight boven modified files.
-- automatisch formatten bij een save.
-- aanpassingen cursor.
+- Highlight boven modified files.
+- Automatisch formatten bij een save.
+- Aanpassingen cursor.
+- Cli kleuren
+
+Zie hier mijn settings.json:
+
+<img src="./images/codeEditor2.PNG" alt="picture settings.json" width="400"/>
 
 ## 💻 Mijn code editor
 
@@ -24,4 +29,10 @@ Zie hieronder mijn code editor:
 
 <img src="./images/codeEditor.PNG" alt="picture of my code editor" width="400"/>
 
-<!-- TODO: meer foto's van settings.json, CLI aanpassen -->
+### Bronvermelding
+
+- Base16 Terminal Colors for Visual Studio Code. (z.d.). Glitchbone. https://glitchbone.github.io/vscode-base16-term/#/atelier-savanna
+
+
+
+
