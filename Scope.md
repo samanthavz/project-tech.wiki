@@ -22,6 +22,8 @@ In dit geval is het "if" block de scope. Binnen die if statement kan je ```messa
 
 Een function is ook een scope. In dit geval is het een scope voor ```let```, ```const``` en dit keer ook ```var```. Het heeft hetzelfde idee als het voorbeeld hierboven, maar dan met een functie. Een module, een block javascript dat je importeert in je huidige code, is ook een scope. Alles wat je in deze module zet kan je niet gebruiken in het bestand waar je die module import, tenzij je ```export``` gebruikt bij die variabele.
 
+<!-- TODO: meer voorbeelden van verschillende scopes-->
+
 ## Nested scopes
 
 Het lijkt allemaal best simpel, maar je kan het natuurlijk zo lastig maken als je wilt. Zo kan je ook scopes nesten. Hieronder is een voorbeeld van eigen geschreven code die laat zien wanneer een ```console.log``` wel/niet werkt.

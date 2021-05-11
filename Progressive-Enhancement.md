@@ -16,6 +16,8 @@ Ik kwam ook de term "graceful degradation" tegen en veel mensen vragen zich af w
 
 Als jij veel bezoekers op jouw website krijgt, krijg je dan ook te maken met veel verschillende gebruikers. Niet elke gebruiker zou bijvoorbeeld JavaScript ondersteunen. Als jij jouw website laat afhangen van JavaScript, wordt het al snel onbruikbaar voor een aantal van deze mensen. Je wil een goede balans creëren tussen een goede website en een toegankelijke website en dat doe je dus met Progressive Enhancement. Daarnaast verandert alles snel. Kijk maar hoe veel nieuwe apparaten er elk jaar uitkomen. We willen daarom flexibele websites, die met alle nieuwe **en oude** technologieën mee gaan.
 
+<!-- TODO: jouw progressive enhancement laten zien/code-->
+
 ---
 
 ### Bronvermelding
