@@ -16,7 +16,13 @@ Ik kwam ook de term "graceful degradation" tegen en veel mensen vragen zich af w
 
 Als jij veel bezoekers op jouw website krijgt, krijg je dan ook te maken met veel verschillende gebruikers. Niet elke gebruiker zou bijvoorbeeld JavaScript ondersteunen. Als jij jouw website laat afhangen van JavaScript, wordt het al snel onbruikbaar voor een aantal van deze mensen. Je wil een goede balans creëren tussen een goede website en een toegankelijke website en dat doe je dus met Progressive Enhancement. Daarnaast verandert alles snel. Kijk maar hoe veel nieuwe apparaten er elk jaar uitkomen. We willen daarom flexibele websites, die met alle nieuwe **en oude** technologieën mee gaan.
 
-<!-- TODO: jouw progressive enhancement laten zien/code-->
+## Mijn app
+
+Aangezien een van de leerdoelen van dit blok progressive enhancement is, heb ik het ook bij mijn app toegepast (naast dat het ook gewoon handig is om te doen). Hieronder zie je de homepage. Bij foto 1 maak ik alleen gebruik van HTML. Bij foto 2 heb ik CSS toegevoegd en bij foto 3 JavaScript. Goed om te weten: bij elke stap werkt de feature nogsteeds, dus zelfs met alleen html kan je vrolijk doorswipen (alleen ziet het er niet heel mooi uit).
+
+<img src="./images/html.png" alt="html only website" width="330"/>
+<img src="./images/codeplan7.PNG" alt="html+css website" width="400"/>
+<img src="./images/js.png" alt="html+css+js website" width="400"/>
 
 ---
 

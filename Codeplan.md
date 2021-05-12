@@ -38,12 +38,19 @@ Ik gebruik een button wanneer het klikken voor verandering moet zorgen in de cod
 
 ## 🌿 Stap 2: CSS
 
-Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthetisch beter gaat uit zien. Wat functionaliteit betreft, gaat er niks veranderen. Ik wil vooral veel gebruik gaan maken van `flexbox`. Met behulp van `position` kan ik tekst over een image krijgen. Daarnaast zal ik een font toevoegen en kleuren/borders hier en daar aanpassen. Ook ga ik er voor zorgen dat de app responsive wordt, hoewel mijn focus op mobile ligt. Bij het design ben ik geinspireerd door [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass) en zal er ongeveer zo uit komen te zien:
+Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthetisch beter gaat uit zien. Wat functionaliteit betreft, gaat er niks veranderen. Ik wil vooral veel gebruik gaan maken van `flexbox`. Met behulp van `position` kan ik tekst over een image krijgen. Daarnaast zal ik een font toevoegen en kleuren/borders hier en daar aanpassen. Ook ga ik er voor zorgen dat de app responsive wordt, hoewel mijn focus op mobile ligt. Bij het design ben ik geinspireerd door [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass) en zal er ongeveer zo uit komen te zien (het design):
 
 <img src="./images/hifi3.png" alt="hifi wireframe" width="400"/>
 <img src="./images/hifi5.png" alt="hifi wireframe" width="400"/>
 
-<!-- TODO: foto's van je css erin -->
+En hier hoe het er uiteindelijk uit ziet (met css):
+
+<img src="./images/codeplan8.PNG" alt="hifi wireframe" width="400"/>
+<img src="./images/codeplan7.PNG" alt="hifi wireframe" width="400"/>
+<img src="./images/codeplan9.PNG" alt="hifi wireframe" width="400"/>
+
+Ik heb ervoor gekozen om de navigatie balk iets aan te passen, want ik vond de cirkels eromheen niet mooi achteraf. Verder heb ik geprobeerd zo dicht bij het design te komen, en volgensmij is dat wel goed gelukt.
+
 
 ---
 
