@@ -13,7 +13,7 @@ Er zijn meerdere scopes:
 - Module scope
 - Block scope
 
-### Global scope
+#### Global scope
 
 Zoals hierboven genoemd, is een global scope de buitenste scope (oftwel de app zelf). Elke variabele die niet binnen een function of block scope staat, staat in de global scope. Zo heb je dus altijd toegang tot deze variabelen. Zie hier een voorbeeld van een global scope:
 
@@ -28,7 +28,7 @@ global();
 // in de console: 'I am in the global scope'
 ```
 
-### Local/function scope
+#### Local/function scope
 
 Zodra een variabele aangemaakt wordt binnen een functie, staan ze in een local scope. Je hebt nu alleen nog toegang tot deze variabele binnen die functie scope. Buiten de functie kan je ze niet gebruiken. Zie hier een voorbeeld van een local scope:
 
@@ -45,11 +45,11 @@ console.log(localVar);
 // Dit gaat zeggen dat localVar niet defined is
 ```
 
-### Module scope
+#### Module scope
 
 Een module, een block javascript dat je importeert in je huidige code, is ook een scope. Alles wat je in deze module zet kan je niet gebruiken in het bestand waar je die module import, tenzij je `export` gebruikt bij die variabele. Dit is vergelijkbaar met een function scope, waarbij het ene bestand de functie is en het bestand waarin je die functie importeert de global scope is.
 
-### Block scope
+#### Block scope
 
 Een block scope bestaat voornamelijk uit {curly braces} en heeft hetzelfde idee als een function scope. In dit geval is het "if" block de scope. Binnen die if statement kan je `message` loggen. Daarbuiten niet, want dat is dus buiten de scope. `If` is hier een voorbeeld van een code block, net zoals `for` en `while`. Zie hieronder het voorbeeld:
 
