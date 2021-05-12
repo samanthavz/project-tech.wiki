@@ -13,7 +13,7 @@ Je kan voor jezelf invullen wanneer je commits maakt, hoe je commits maakt, hoe 
 #### Commits
 Ik ga in ieder geval zo veel mogelijk commits maken. Zo kan ik altijd makkelijk terug en hoef ik me niet zorgen te maken dat ik code niet heb opgeslagen. Zodra ik aan committen denk, moet ik dit doen. De hoofdregel is: ik mag vsc niet afsluiten als de code niet gecommit is.
 
-### Cli
+#### Cli
 Voor die commits gebruik ik de terminal en niet de website. Waarom? Omdat ik dit nu al via deze manier doe sinds internetstandaarden en het is simpelweg veel sneller en kost je een simpele handeling:
 
 1. Zorg dat je in de juiste folder zit (gebruik ```cd``` om daar te komen)

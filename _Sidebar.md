@@ -22,10 +22,10 @@
 
 ## Configuration
 
-- [Version Control]()
+- [Version Control](https://github.com/samanthavz/project-tech/wiki/Git)
 - [Text Editor](https://github.com/samanthavz/project-tech/wiki/Text-Editor)
 - [Command Line]()
-- [Coding standards]()
+- [Coding standards](https://github.com/samanthavz/project-tech/wiki/Coding-Standards)
 - [Linters](https://github.com/samanthavz/project-tech/wiki/Linters)
 - [Deployment]()
 
