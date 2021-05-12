@@ -6,7 +6,7 @@ Stel je hebt een functie waarin je een console.log hebt staan en je roept deze f
 
 Ik ga dit voorbeeld ook duidelijker maken met een stukje code:
 
-```
+```js
 let dog = {
  sound: ‘woof’
  talk: function() {
@@ -22,7 +22,7 @@ In dit geval roep je de `talk()` functie aan die in een object staat. Omdat de c
 
 Met call kan je een functie binden aan een object, bijvoorbeeld om `this` toe te wijzen. Zie:
 
-```
+```js
 var sayName = () ={
  console.log(‘My name is ’ + this.name);
 });
