@@ -43,7 +43,7 @@ Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthet
 <img src="./images/hifi3.png" alt="hifi wireframe" width="300"/>
 <img src="./images/hifi5.png" alt="hifi wireframe" width="300"/>
 
-En hier hoe het er uiteindelijk uit ziet (met css):
+En hier hoe het er uiteindelijk uit ziet (met css), ik gebruik nog wel dezelfde afbeelding, maar dat wordt aangepast via de database:
 
 <img src="./images/codeplan7.PNG" alt="hifi wireframe" width="300"/>
 <img src="./images/codeplan9.PNG" alt="hifi wireframe" width="300"/>
