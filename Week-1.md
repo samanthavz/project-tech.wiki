@@ -40,4 +40,10 @@ Daarnaast heb ik wel een stukje in mijn wiki gezet over [progressive enhancement
 
 1. Progressive enhancement is een werkwijze waarmee je ervoor zorgt dat je website voor iedereen toegankelijk is, met of zonder javascript/css.
 
+# Feedback week 1
+
+Aangezien ik al een paar Lo-Fi designs had uitgewerkt, heb ik daar feedback op kunnen krijgen. Ik ging voor een tinder-like app, en daardoor had ik ook een basic like en dislike button. De feedback die ik daarop kreeg was dat ik iets origineels moest verzinnen wat meer past bij een honden matching app. Zo stap je toch een beetje weg van het tinder design. Ik heb er vervolgens voor gekozen om de like en dislike button weg te halen en een groot bot te plaatsen. Als je een hond wilt liken swipe je dat bot dus naar die hond. Om te disliken swipe je het kaartje weer weg.
+
 ![my octocat](./images/octocat.PNG)
+
+

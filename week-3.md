@@ -41,3 +41,7 @@ In week 3 heb ik een stukje in mijn wiki geschreven over scope en context. Voora
 - Theorie over scope
 - Theorie over context
 - Theorie over higher-order functions
+
+# Feedback week 3
+
+Tijdens de les van backend kreeg ik feedback dat mijn form post nog te weinig was. Ik moest dus ook een filter functie toevoegen. Dit is wat ik voor A1 dus nog moet toevoegen. Bij frontend heb ik ook feedback gekregen op mijn samenvattingen over Scope, Progressive enhancement en Context. Het zag er allemaal prima uit maar ik kon hier en daar nog wat dingen aanvullen. Bijvoorbeeld progressive enhancement afbeeldingen laten zien van mijn eigen app en meer vertellen over de verschillende soorten scopes.

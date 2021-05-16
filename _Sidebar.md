@@ -39,8 +39,4 @@
 - [JavaScript concepts]()
 - [Component]()
 
-## Meta
 
-- [Feedback]()
-- [Progress]()
-- [Resources]()

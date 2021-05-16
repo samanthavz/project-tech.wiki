@@ -37,3 +37,9 @@ Deze week moesten we opnieuw een paar hoofdstukken lezen, dus dat is het eerste 
 
 1. Dat het maken van een codeplan nuttig kan zijn en je een duidelijk beeld geeft over hoe je je code gaat schrijven.
 2. Ik heb mijn kennis over event handlers op kunnen frissen dankzij het lezen van hoofdstuk 15.
+
+# Feedback week 2
+
+Aangezien ik mijn issues heb ingeleverd heeft een student assistent er op gereageerd. Over het algemeen was dit erg positief en had hij mijn vraag beantwoord over de mappenstructuur m.b.t de templating engine. Het maakte volgens hem niet uit hoe mijn mappenstructuur daarbij in elkaar zit, want het is voor iedereen anders. 
+
+Daarnaast heb ik deze week niet veel feedback gekregen, naast dat ik verder moet gaan met CSS.
