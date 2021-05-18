@@ -1,6 +1,7 @@
 ## Concept
 
 - [Ideas & Concept](https://github.com/samanthavz/project-tech/wiki/Concept)
+- [Competitie onderzoek](https://github.com/samanthavz/project-tech/wiki/Competition)
 - [Job Stories](https://github.com/samanthavz/project-tech/wiki/Job-Stories)
 - [Requirements](https://github.com/samanthavz/project-tech/wiki/Requirements)
 - [Interface](https://github.com/samanthavz/project-tech/wiki/Interface)
