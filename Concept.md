@@ -1,6 +1,5 @@
 # ✨ Het Concept ✨
 
-<!-- TODO: competition analysis toevoegen -->
 <!-- TODO: voeg hier een daar een conclusie toe met een link naar de volgende pagina -->
 
 <img src="./images/mindmap.png" alt="mindmap" width="500"/>
