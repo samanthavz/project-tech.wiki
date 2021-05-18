@@ -15,6 +15,7 @@ Dit vat eigenlijk al samen waarom het belangrijk is dat je code clean en overzic
 5. Overzichtelijk mappenstuctuur. Hoewel dit geen code is, vind ik het toch belangrijk dat mensen mijn code makkelijk kan terugvinden. Zo zet ik niet alles los in de root, maar maak ik mappen aan met een duidelijke naam.
 
 ## Refactoring
+<!-- TODO: refactoring meer uitbreiden -->
 
 Ik begon dit project met niet veel coding standards. Het is in dat geval handig om opnieuw te kijken naar je code om hier en daar wat aan te passen. Dit heb ik dus ook voor dit project gedaan met behulp van de [clean code javascript repo](https://github.com/ryanmcdermott/clean-code-javascript). Ik heb hier een paar concepten uit gehaald die ik toegepast heb op mijn code:
 

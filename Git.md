@@ -6,12 +6,18 @@ Version control is een systeem waarbij je versies van een bestand kan opslaan om
 
 Voor version control gebruik ik [GIT](https://git-scm.com/). GIT is een open source version control system waarbij je makkelijk je code kan opslaan op GitHub. Via GIT kan je commits maken en je code pushen. Dit kan bijvoorbeeld naar de default branch ```master``` maar ook naar een andere branch. Deze andere branches staan los van de main code en je kan er dus ook mee werken zonder die code te beïnvloeden. Dit kan erg handig zijn als je bijvoorbeeld in een team werkt. Je kan dan zonder de main code aan te passen dingen gaan uitproberen. Zo kan je hier en daar testen en als het niks wordt, kan je het makkelijk verwijderen. Ook kan je tegelijk aan verschillende features werken. Zodra jij en je teamgenoten de code goed vinden, kan je een branch mergen met je main code.
 
+<img src="./images/git.png" alt="example terminla git code" width="450"/>
+
 ## 🧠 GIT strategies
 
 Je kan voor jezelf invullen wanneer je commits maakt, hoe je commits maakt, hoe en met welke brances je werkt etc. Dus hoe pak ik dit aan?
 
 #### Commits
-Ik ga in ieder geval zo veel mogelijk commits maken. Zo kan ik altijd makkelijk terug en hoef ik me niet zorgen te maken dat ik code niet heb opgeslagen. Zodra ik aan committen denk, moet ik dit doen. De hoofdregel is: ik mag vsc niet afsluiten als de code niet gecommit is.
+Ik ga in ieder geval zo veel mogelijk commits maken. Zo kan ik altijd makkelijk terug en hoef ik me niet zorgen te maken dat ik code niet heb opgeslagen. Zodra ik aan committen denk, moet ik dit doen. De hoofdregel is: ik mag vsc niet afsluiten als de code niet gecommit is. Regels voor commit messages:
+
+- Zo kort en duidelijk mogelijk
+- kleine letters
+- Het moet voor anderen ook logisch zijn
 
 #### Cli
 Voor die commits gebruik ik de terminal en niet de website. Waarom? Omdat ik dit nu al via deze manier doe sinds internetstandaarden en het is simpelweg veel sneller en kost je een simpele handeling:
