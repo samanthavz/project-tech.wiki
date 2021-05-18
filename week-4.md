@@ -17,3 +17,5 @@
 ### wat heb ik geleerd?
 
 # Feedback week 4
+
+[feedback van Stein](./images/Feedback-Samantha.pdf)

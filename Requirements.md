@@ -1,4 +1,4 @@
-Voor mijn gekozen [Job story](https://github.com/samanthavz/project-tech/wiki/Job-Stories) heb ik de volgende requirements opgesteld. Deze requirements moeten uitgewerkt worden voor mijn functionaliteit.
+Voor mijn gekozen [Job story](https://github.com/samanthavz/project-tech/wiki/Job-Stories) heb ik de volgende requirements opgesteld. Dit gaat mij een beeld geven van wat er allemaal in de app moet komen. Ik heb onderscheid gemaakt van must-have, should-have en could-have. Waarbij must-haves in de app moeten, should-haves in de app moeten als ik daar de tijd voor heb en could-haves een extra bonus zijn.
 
 ### Must have:
 
