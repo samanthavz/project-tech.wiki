@@ -1,5 +1,8 @@
 # ✨ Het Concept ✨
 
+<!-- TODO: competition analysis toevoegen -->
+<!-- TODO: voeg hier een daar een conclusie toe met een link naar de volgende pagina -->
+
 <img src="./images/mindmap.png" alt="mindmap" width="500"/>
 
 Ik ben voor het bedenken van een concept begonnen met een mindmap. Hierbij staat matching centraal en ben ik gaan kijken naar onderwerpen die mij aanspreken. Ik begon eerst heel erg te kijken naar games, maar omdat ik vaak die kant op ga, wil ik eigenlijk iets anders doen. Vrienden/love-interests vond ik te veel op tinder lijken, dus dat werd het ook niet. Uiteindelijk kwam ik uit bij dieren en begon ik te denken "waarom zou een dier willen matchen". En toen dacht ik aan asielhonden die geen baasje kunnen vinden. Dit lijkt me een leuk idee en ik heb hier dus uiteindelijk voor gekozen. 
