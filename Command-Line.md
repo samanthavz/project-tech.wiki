@@ -49,3 +49,12 @@ npm start // om het start script te beginnen
 npm run dev // om een custom script genaamd "dev" te beginnen
 npm install // om alles in de node.js omgeving te installeren
 npm install RandomPackage // om een npm package te installeren
+```
+
+
+### Bronvermelding
+
+- A Designer’s Guide to the Terminal. (z.d.). React for Design. https://react.design/terminal
+- Wikipedia-bijdragers. (2021, 24 maart). Command-line-interface. Wikipedia. https://nl.wikipedia.org/wiki/Command-line-interface
+
+

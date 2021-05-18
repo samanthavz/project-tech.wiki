@@ -24,7 +24,7 @@
 
 - [Version Control](https://github.com/samanthavz/project-tech/wiki/Git)
 - [Text Editor](https://github.com/samanthavz/project-tech/wiki/Text-Editor)
-- [Command Line]() 
+- [Command Line](https://github.com/samanthavz/project-tech/wiki/Command-Line) 
 - [Coding standards](https://github.com/samanthavz/project-tech/wiki/Coding-Standards)
 - [Linters](https://github.com/samanthavz/project-tech/wiki/Linters)
 - [Deployment]()
