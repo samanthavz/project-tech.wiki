@@ -27,7 +27,7 @@
 - [Command Line](https://github.com/samanthavz/project-tech/wiki/Command-Line) 
 - [Coding standards](https://github.com/samanthavz/project-tech/wiki/Coding-Standards)
 - [Linters](https://github.com/samanthavz/project-tech/wiki/Linters)
-- [Deployment]()
+- [Deployment](https://github.com/samanthavz/project-tech/wiki/Deployment)
 
 ## Server-side
 
