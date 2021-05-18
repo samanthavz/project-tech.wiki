@@ -30,3 +30,5 @@ Voor die commits gebruik ik de terminal en niet de website. Waarom? Omdat ik dit
 #### Branches
 
 Aangezien ik bij dit onderdeel nog alleen werk, zijn branches niet noodzakelijk. Ik ben de enige die commits maakt dus dingen zoals merge conflicts (Dat 2 stukken code elkaar overwriten en je er één moet kiezen) gaat niet gebeuren. Wanneer het teamonderdeel begint, ga ik wel met branches werken. Bijvoorbeeld een aparte branch voor elke feature van de app.
+
+Ga verder naar [Text editor](https://github.com/samanthavz/project-tech/wiki/Text-Editor) om te lezen hoe ik mijn code editor aanpas naar mijn wensen.

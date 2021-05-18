@@ -48,3 +48,5 @@ console.error(error);
 <img src="./images/refactor6.png" alt="example of comment" width="250"/>
 
 <!-- TODO: voeg nog een voorbeeld toe wanneer je meer js hebt -->
+
+Nu dat mijn code is opgeruimd en allemaal werkt, is het tijd voor [deployment](https://github.com/samanthavz/project-tech/wiki/Deployment)!
