@@ -20,3 +20,4 @@ Voor mijn gekozen [Job story](https://github.com/samanthavz/project-tech/wiki/Jo
 - De app moet een loading screen bevatten.
 - De gebruiker moet de chat kunnen openen.
 - Er moet een report knop aanwezig zijn.
+- Zoekbalk in matches.

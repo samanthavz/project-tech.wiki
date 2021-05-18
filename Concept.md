@@ -17,5 +17,5 @@ Om een hond te liken kan je hem/haar een bot geven. Om een hond te disliken swip
 
 ### Bronvermelding
 
-- Afbeelding:
-  MOODMAN. (z.d.). [Gif van een hond]. GIPHY. https://media.giphy.com/media/1d7F9xyq6j7C1ojbC5/giphy.gif
+- MOODMAN. (z.d.). [Gif van een hond]. GIPHY. https://media.giphy.com/media/1d7F9xyq6j7C1ojbC5/giphy.gif
+- Indraksh, A. (2020, 7 mei). [Interface van tinder]. How Tinder makes you forgive its bad design. https://uxdesign.cc/how-tinder-makes-you-forgive-its-bad-design-3a0ecfe1246b
