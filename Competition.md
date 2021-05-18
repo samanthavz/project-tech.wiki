@@ -29,9 +29,9 @@ Ik heb drie apps bekeken om inspiratie op te doen voor mijn app en om te kijken 
 2. Inspiratie voor het dislike design van bumble
 3. Inspiratie voor een zoekbalk van Match
 
-Zie [interface](https://github.com/samanthavz/project-tech/wiki/Interface) voor het design. Het kan zijn dat niet alle bovenste ideeën zijn verwerkt in het design, omdat ze onder "could-have" vallen wat betreft de [requirements](https://github.com/samanthavz/project-tech/wiki/Requirements).
-
 ---
+
+Zie [interface](https://github.com/samanthavz/project-tech/wiki/Interface) voor het design. Het kan zijn dat niet alle bovenste ideeën zijn verwerkt in het design, omdat ze onder "could-have" vallen wat betreft de [requirements](https://github.com/samanthavz/project-tech/wiki/Requirements).
 
 ### Bronvermelding
 

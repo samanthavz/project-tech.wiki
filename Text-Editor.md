@@ -31,6 +31,8 @@ Zie hieronder mijn code editor:
 
 <img src="./images/codeEditor.PNG" alt="picture of my code editor" width="400"/>
 
+--- 
+
 Zoals ik al zei heeft een code-editor ook vaak een build-in terminal (een CLI). Ga naar [command line](https://github.com/samanthavz/project-tech/wiki/Command-Line) om hier meer over te lezen. Als je meer wilt weten over de linters die ik heb geïnstalleerd, ga dan naar [linters](https://github.com/samanthavz/project-tech/wiki/Linters).
 
 ### Bronvermelding

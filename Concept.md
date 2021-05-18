@@ -10,6 +10,8 @@ Ik ben vervolgens na gaan denken over het hele concept. Uiteindelijk kwam ik uit
 
 Om een hond te liken kan je hem/haar een bot geven. Om een hond te disliken swipe je hem/haar weg (maar wie zou nou een hond wegswipen?). Dit is dan ook de interactie die ik ga uitwerken; het liken. Vervolgens komt de gelikete hond terecht tussen een lijst met matches. De gebruikers kunnen nu een gesprek aangaan met de hond (super realistisch) en meer informatie zien zoals het telefoonnummer van het asiel, locatie, medische achtergrond etc. Dit laatste ga ik waarschijnlijk niet uitwerken, omdat het buiten mijn feature valt.
 
+---
+
 Bij [competition onderzoek](https://github.com/samanthavz/project-tech/wiki/Competition) heb ik gedocumenteerd waar ik onderzoek naar heb gedaan en hoe ik hier inspiratie uit haal. Als je meer wilt lezen over wat ik elke week doe/leer, bekijk dan mijn weekly recaps! Zie hier [week 1](https://github.com/samanthavz/project-tech/wiki/Week-1)
 
 ![gif of a funny dog](https://media.giphy.com/media/1d7F9xyq6j7C1ojbC5/giphy.gif)

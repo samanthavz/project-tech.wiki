@@ -50,6 +50,9 @@ npm run dev // om een custom script genaamd "dev" te beginnen
 npm install // om alles in de node.js omgeving te installeren
 npm install RandomPackage // om een npm package te installeren
 ```
+
+---
+
 Nu dat ik meer heb verteld over waarmee ik werk (vscode, de build-in terminal en git), ga ik bij [coding standards](https://github.com/samanthavz/project-tech/wiki/Coding-Standards) meer in op hoe ik mijn code schrijf (en verbeter).
 
 ### Bronvermelding

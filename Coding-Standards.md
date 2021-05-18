@@ -49,4 +49,6 @@ console.error(error);
 
 <!-- TODO: voeg nog een voorbeeld toe wanneer je meer js hebt -->
 
+---
+
 Nu dat mijn code is opgeruimd en allemaal werkt, is het tijd voor [deployment](https://github.com/samanthavz/project-tech/wiki/Deployment)!
