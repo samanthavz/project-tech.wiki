@@ -1,6 +1,6 @@
 # 🥇 Competition research
 
-Tijdens het bedenken van een concept is het altijd handig om onderzoek te doen naar soortgelijke apps. Zo kan je zien wat er al op de markt is en inspiratie op doen. Ook kan je kijken naar bepaalde design patterns die vaak gebruikt worden bij deze soortgelijke apps en deze toepasen op je eigen app. Al met al is het onderzoeken van competitie erg nuttig voor je eigen app en kan het er alleen maar beter van worden.
+Tijdens het bedenken van een concept is het altijd handig om onderzoek te doen naar soortgelijke apps. Zo kan je zien wat er al op de markt is en inspiratie op doen. Ook kan je kijken naar bepaalde design patterns die vaak gebruikt worden bij deze soortgelijke apps en deze toepassen op je eigen app. Al met al is het onderzoeken van competitie erg nuttig voor je eigen app en kan het er alleen maar beter van worden.
 
 Aangezien ik bezig ben met een like-feature voor een matching app, ga ik ook onderzoek doen naar andere matching apps. Hierbij let ik op design patterns zoals liking, disliking, chatten, deleten en navigeren.
 
@@ -18,15 +18,15 @@ Bumble is ook een veel gebruikte app in nederland. Het lijkt opnieuw veel op het
 
 ## Match
 
-[Match](https://play.google.com/store/apps/details?id=com.match.android.matchmobile&hl=nl&gl=US) wordt vooral veel gebruikt in amerika en lijkt erg op Tinder. Match maakt net als tinder gebruik van het swiping concept. Ook hierbij is het idee dat er een like en dislike knop is. Wat mij opviel bij match is dat je ook zelf kan gaan zoeken met een zoekbalk. Deze design pattern gaf mij inspiratie en ik ben van plan om misschien een zoekbalk toe te voegen bij de match lijst. Als je heel veel matches hebt dan kan je bijvoorbeeld gaan zoeken naar een naam of een prijs.
+[Match](https://play.google.com/store/apps/details?id=com.match.android.matchmobile&hl=nl&gl=US) wordt vooral veel gebruikt in de Verenigde Staten en lijkt erg op Tinder. Match maakt net als tinder gebruik van het swiping concept. Ook hierbij is het idee dat er een like en dislike knop is. Wat mij opviel bij match is dat je ook zelf kan gaan zoeken met een zoekbalk. Deze design pattern gaf mij inspiratie en ik ben van plan om misschien een zoekbalk toe te voegen bij de match lijst. Als je heel veel matches hebt dan kan je bijvoorbeeld gaan zoeken naar een naam of een prijs.
 
 <img src="./images/inspo2.PNG" alt="match interface" width="450"/>
 
 # Conclusie
 
 Ik heb drie apps bekeken om inspiratie op te doen voor mijn app en om te kijken wat er al bestaat. Uit de drie apps heb ik de volgende ideeën kunnen halen:
-1. Inspiratie voor de match-lijst van tinder
-2. Inspiratie voor het dislike design van bumble
+1. Inspiratie voor de match-lijst van Tinder
+2. Inspiratie voor het dislike design van Bumble
 3. Inspiratie voor een zoekbalk van Match
 
 ---

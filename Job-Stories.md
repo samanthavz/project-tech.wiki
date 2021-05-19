@@ -1,4 +1,4 @@
-Voor mijn concept heb ik een paar Job Stories bedacht. Ik ga hier één van uitkiezen die ik vervolgens ga uitwerken. Hier onder heb ik de Job Stories geformuleerd. Omdat ik nog niet goed wist welke feature ik wil, heb ik er 6 bedacht.
+Voor mijn concept heb ik een paar Job Stories bedacht. Ik ga hier één van uitkiezen die ik vervolgens ga uitwerken. Hieronder heb ik de Job Stories geformuleerd. Omdat ik nog niet goed wist welke feature ik wil, heb ik er 6 bedacht.
 
 ### 5+ Job Stories:
 

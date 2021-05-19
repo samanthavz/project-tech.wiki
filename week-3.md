@@ -4,7 +4,7 @@
 
 Deze week ben ik aan de slag gegaan met mijn code editor. Zo heb ik wat extensies geïnstalleerd en geleerd over linters/formatters. Ik heb vervolgens mijn wiki aangevuld en nieuwe pages toegevoegd zoals [Text Editor](https://github.com/samanthavz/project-tech/wiki/Text-Editor) en [Linters](https://github.com/samanthavz/project-tech/wiki/Text-Editor). Ik heb ook een run script gemaakt voor ESLint, zodat wanneer ik samen ga werken met anderen ik alvast weet hoe we makkelijk één linter kunnen volgen.
 
-Het was deze week optioneel om je te verdiepen in build tools. Ik ben redelijk geinteresseerd in [SASS](https://sass-lang.com/). Alleen weet ik niet zeker of ik mijn geschreven css nu nog wil omzetten in sass. Ik moet namelijk in de vakantie best veel tijd besteden aan het bouwen van mijn app en ik wil niet veel tijd kwijt zijn aan het omschrijven van mijn css naar sass. Ik heb wel gehoord over github actions, wat ervoor zorgt dat je de code die je naar github pusht automatisch online kan zetten op een server. Dit lijkt mij erg handig want dan hoef je niet alles handmatig te vervangen in bijvoorbeeld filezilla. Omdat we onze website nog niet online hebben staat wil ik me hier pas in verdiepen zodra ik aan het eind nog tijd over heb.
+Het was deze week optioneel om je te verdiepen in build tools. Ik ben redelijk geinteresseerd in [SASS](https://sass-lang.com/). Alleen weet ik niet zeker of ik mijn geschreven css nu nog wil omzetten in sass. Ik moet namelijk in de vakantie best veel tijd besteden aan het bouwen van mijn app en ik wil niet veel tijd kwijt zijn aan het omschrijven van mijn css naar sass. Ik heb wel gehoord over github actions, wat ervoor zorgt dat je de code die je naar github pusht automatisch online kan zetten op een server. Dit lijkt mij erg handig want dan hoef je niet alles handmatig te vervangen in bijvoorbeeld filezilla. Omdat ik mijn website nog niet online heb staan wil ik me hier pas in verdiepen zodra ik aan het eind nog tijd over heb. (spoiler alert: heroku doet dit al automatisch voor je)
 
 Als laatste heb ik mijn wiki hier en daar verbeterd en ben ik verder gegaan met het bouwen van mijn functionaliteit.
 
@@ -36,7 +36,7 @@ Het laten werken van mijn form is gelukt, en als het goed is werkt alles nu! Het
 
 In week 3 heb ik een stukje in mijn wiki geschreven over scope en context. Vooral context was redelijk vaag in het begin, maar na veel leeswerk begrijp ik het nu. Verder heb ik weer een hoofdstuk samengevat (hoofdstuk 5) en heb de samenvatting in een issue gezet. Ik ben ook verder gegaan met de CSS die nu zo goed als af is. Ik kan nu beginnen aan de JavaScript.
 
-### wat heb ik geleerd?
+### Wat heb ik geleerd?
 
 - Theorie over scope
 - Theorie over context

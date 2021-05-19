@@ -30,7 +30,7 @@ global();
 
 #### Local/function scope
 
-Zodra een variabele aangemaakt wordt binnen een functie, staan ze in een local scope. Je hebt nu alleen nog toegang tot deze variabele binnen die functie scope. Buiten de functie kan je ze niet gebruiken. Zie hier een voorbeeld van een local scope:
+Zodra een variabele aangemaakt wordt binnen een functie, staat het in een local scope. Je hebt nu alleen nog toegang tot deze variabele binnen die functie scope. Buiten de functie kan je ze niet gebruiken. Zie hier een voorbeeld van een local scope:
 
 ```js
 function local() {
@@ -61,7 +61,7 @@ if (true) {
 console.log(message); // werkt niet
 ```
 
-**Let op:** `let` en `const` zijn block scoped, dus die zijn toegankelijk binnen een bepaalde scope. `Var` daarintegen is <u>niet</u> block scoped, dus wat hierboven wordt uitgelegd, geldt niet voor `var`. Je kan die namelijk binnen een block scopes declaren, maar alsnog buiten de scope gebruiken. Dus met uitzondering van een function en modules scope, wat een scope is voor `let`, `const` en ook `var`. Daarom heb ik bij de andere voorbeelden gebruik gemaakt van `var`.
+**Let op:** `let` en `const` zijn block scoped, dus die zijn toegankelijk binnen een bepaalde scope. `Var` daarintegen is <u>niet</u> block scoped, dus wat hierboven wordt uitgelegd, geldt niet voor `var`. Je kan die namelijk binnen een block scope declaren, maar alsnog buiten de scope gebruiken. Dus met uitzondering van een function en modules scope, wat een scope is voor `let`, `const` en ook `var`. Daarom heb ik bij de andere voorbeelden gebruik gemaakt van `var`.
 
 ## Nested scopes
 
@@ -95,7 +95,7 @@ Het kwam net al voorbij; scope chain. Heel simpel gezegd: de scope chain zijn al
 
 ## Waarom is een scope belangrijk?
 
-Met behulp van scopes heb jij controle over de toegankelijkheid van variabels, dit kan bijvoorbeeld zorgen voor meer veiligheid. Zo kan je alleen bij en variabele als je die nodig hebt en heb je misschien geen toegang in gevallen dat dat niet nodig is. Daarnaast, zoals ik het al een beetje genoemd had, is de naam van een variabele gekoppeld aan een scope, dit betekent dat je dezelfde naam binnen een andere scope ook kan gebruiken, zonder problemen.
+Met behulp van scopes heb jij controle over de toegankelijkheid van variabelen, dit kan bijvoorbeeld zorgen voor meer veiligheid. Zo kan je alleen bij een variabele als je die nodig hebt en heb je misschien geen toegang in gevallen dat dat niet nodig is. Daarnaast, zoals ik het al een beetje genoemd had, is de naam van een variabele gekoppeld aan een scope, dit betekent dat je dezelfde naam binnen een andere scope ook kan gebruiken, zonder problemen.
 
 ---
 

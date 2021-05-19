@@ -28,7 +28,7 @@ Ik ga gebruik maken van een database en Node.js (server side). Er is een grote d
 
 #### 2. Waarom gebruik ik zo veel divjes?
 
-Omdat ik ze nodig heb voor styling. Je zult zien dat ik veel containers heb in mijn styling en ik ga veel werken met `flexbox` om alles goed naast/onder elkaar te krijgen. Daardoor vind ik het fijn om met veel div's te werken en vaak hebben ze ook geen betere vervanger, omdat het dus voor styling bedoelt is.
+Omdat ik ze nodig heb voor styling. Je zult zien dat ik veel containers heb in mijn styling en ik ga veel werken met `flexbox` om alles goed naast/onder elkaar te krijgen. Daardoor vind ik het fijn om met veel div's te werken en vaak hebben ze ook geen betere vervanger, omdat het dus voor styling bedoeld is.
 
 #### 3. Waarom gebruik ik soms een link en soms een button?
 
@@ -38,7 +38,7 @@ Ik gebruik een button wanneer het klikken voor verandering moet zorgen in de cod
 
 ## 🌿 Stap 2: CSS
 
-Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthetisch beter gaat uit zien. Wat functionaliteit betreft, gaat er niks veranderen. Ik wil vooral veel gebruik gaan maken van `flexbox`. Met behulp van `position` kan ik tekst over een image krijgen. Daarnaast zal ik een font toevoegen en kleuren/borders hier en daar aanpassen. Ook ga ik er voor zorgen dat de app responsive wordt, hoewel mijn focus op mobile ligt. Bij het design ben ik geinspireerd door [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass) en zal er ongeveer zo uit komen te zien (het design):
+Tijd voor CSS! Dit betekent dat we styling gaan toevoegen. De app zal er aesthetisch beter gaat uit zien. Wat functionaliteit betreft, gaat er niks veranderen. Ik wil vooral veel gebruik gaan maken van `flexbox`. Met behulp van `position` kan ik tekst over een image krijgen. Daarnaast zal ik een font toevoegen en kleuren/borders hier en daar aanpassen. Ook ga ik ervoor zorgen dat de app responsive wordt, hoewel mijn focus op mobile ligt. Bij het design ben ik geinspireerd door [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass) en zal er ongeveer zo uit komen te zien (het design):
 
 <img src="./images/hifi3.png" alt="hifi wireframe" width="300"/>
 <img src="./images/hifi5.png" alt="hifi wireframe" width="300"/>
@@ -49,14 +49,14 @@ En hier hoe het er uiteindelijk uit ziet (met css), ik gebruik nog wel dezelfde 
 <img src="./images/codeplan9.PNG" alt="hifi wireframe" width="300"/>
 <img src="./images/codeplan8.PNG" alt="hifi wireframe" width="300"/>
 
-Ik heb ervoor gekozen om de navigatie balk iets aan te passen, want ik vond de cirkels eromheen niet mooi achteraf. Verder heb ik geprobeerd zo dicht bij het design te komen, en volgensmij is dat wel goed gelukt.
+Ik heb ervoor gekozen om de navigatie balk iets aan te passen, want ik vond de cirkels eromheen niet mooi achteraf. Verder heb ik geprobeerd zo dicht mogelijk bij het design te komen, en volgens mij is dat wel goed gelukt.
 
 
 ---
 
 ## 🌳 Stap 3: JavaScript
 
-Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScript, is het natuurlijk veel leuker om het botje naar een hond te slepen ipv er alleen op te klikken. Als je een hond wilt disliken, moet je het kaartje ook kunnen wegslepen. Dit soort details zal ik toe gaan voegen met JavaScript. Dit zal ik gaan doen met behulp van event handlers. Ik ga er vanuit dat deze code al lang voor mij is geschreven, dus ik ga hiervoor ook opzoek naar een drag and drop package.
+Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScript, is het natuurlijk veel leuker om het botje naar een hond te slepen ipv er alleen op te klikken. Als je een hond wilt disliken, moet je het kaartje ook kunnen wegslepen. Dit soort details zal ik toe gaan voegen met JavaScript. Dit zal ik gaan doen met behulp van event handlers. Ik ga er vanuit dat deze code al lang voor mij is geschreven, dus ik ga hiervoor ook op zoek naar een drag and drop package.
 
 <!-- TODO: flowchart, foto's van js laten zien -->
 

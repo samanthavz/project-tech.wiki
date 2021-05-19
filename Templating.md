@@ -10,7 +10,7 @@ Er zijn veel verschillende templating engines, maar ik heb vooral gekeken naar `
 
 ### 🐶 PUG
 
-Omdat ik tot nu toe redelijk makkelijk door dit blok heen ga, ben ik voor de uitdaging gegaan. Daarnaast is het ook tijdsefficiënt, wat handig is meegenomen. Ook toen ik er achter kwam dat de branding een pug is (obviously), kon ik het niet laten aangezien mijn app over honden gaat :)
+Omdat ik tot nu toe redelijk makkelijk door dit blok heen ga, ben ik voor de uitdaging gegaan. Daarnaast is het ook tijdsefficiënt, wat handig is meegenomen. Ook toen ik erachter kwam dat de branding een pug is (obviously), kon ik het niet laten aangezien mijn app over honden gaat :)
 
 Aan het begin was het natuurlijk even uitzoeken hoe alles werkt, maar dankzij de [documentation](https://pugjs.org/api/getting-started.html) ben ik er snel uitgekomen. Ik ben daarom ook blij met mijn keuze, want ik heb binnen no-time mijn templates kunnen opzetten! Het gebruik van mixins, blocks, includes en iterations heeft mij ook erg geholpen.
 

@@ -10,7 +10,7 @@ Voor version control gebruik ik [GIT](https://git-scm.com/). GIT is een open sou
 
 ## 🧠 GIT strategies
 
-Je kan voor jezelf invullen wanneer je commits maakt, hoe je commits maakt, hoe en met welke brances je werkt etc. Dus hoe pak ik dit aan?
+Je kan voor jezelf invullen wanneer je commits maakt, hoe je commits maakt, hoe en met welke branches je werkt etc. Dus hoe pak ik dit aan?
 
 #### Commits
 Ik ga in ieder geval zo veel mogelijk commits maken. Zo kan ik altijd makkelijk terug en hoef ik me niet zorgen te maken dat ik code niet heb opgeslagen. Zodra ik aan committen denk, moet ik dit doen. De hoofdregel is: ik mag vsc niet afsluiten als de code niet gecommit is. Regels voor commit messages:

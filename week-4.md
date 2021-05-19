@@ -2,7 +2,7 @@
 
 ### Wat heb ik gedaan?
 
-We komen steeds dicher bij A1, dus er is veel werk te doen. Ik ben bezig geweest met het deployen van mijn app en het refactoren van mijn code. Daarnaast heb ik veel van mijn wiki aangevuld en wat extra pages toegevoegd. Ik ben vooral deze week bezig geweest met het mijn app zelf. Ik ben hier jammer genoeg veel tijd aan kwijt geraakt, omdat het meeste niet gelukt is na er meerde volle dagen aan gezeten te hebben. Dit betekent dat ik qua frontend JavaScript een beetje in tijdnood ga komen deze week, ondanks ik elke week voor liep op het huiswerk. Wat mijn wiki betreft is er geen stress.
+We komen steeds dicher bij A1, dus er is veel werk te doen. Ik ben bezig geweest met het deployen van mijn app en het refactoren van mijn code. Daarnaast heb ik veel van mijn wiki aangevuld en wat extra pages toegevoegd. Ik ben vooral deze week bezig geweest met mijn app zelf. Ik ben hier jammer genoeg veel tijd aan kwijt geraakt, omdat het meeste niet gelukt is na er meerdere volle dagen aan gezeten te hebben. Dit betekent dat ik qua frontend JavaScript een beetje in tijdnood ga komen deze week, ondanks ik elke week voor liep op het huiswerk. Wat mijn wiki betreft is er geen stress.
 
 ### Wat heb ik geleerd?
 
@@ -26,9 +26,9 @@ We komen steeds dicher bij A1, dus er is veel werk te doen. Ik ben bezig geweest
 
 ### Wat heb ik gedaan?
 
-Voor frontend heb ik deze week ook vrij weinig gedaan, omdat ik elke week het huiswerk goed heb bijgehouden. Wel heb ik veel aan de css gewerkt, wat nu af is. Het eind van deze week ga ik de laatste documentatie doen voor A1.
+Voor frontend heb ik deze week ook vrij weinig gedaan, omdat ik elke week het huiswerk goed heb bijgehouden. Wel heb ik veel aan de css gewerkt, wat nu af is. Tegen het eind van deze week ga ik de laatste documentatie doen voor A1.
 
-### wat heb ik geleerd?
+### Wat heb ik geleerd?
 - Wat hoisting is
 - Wat closures zijn
 
@@ -41,4 +41,4 @@ Tijdens de les van project-tech hebben ik en Stein elkaar feedback gegeven. Down
 - Vul je frontend JavaScript nog wat aan
 - Maak nog een deployment page
 
-Dit is dus waar ik de laatste dagen mee aan de slag ga! :)
+Dit is dus waar ik de laatste dagen mee aan de slag ga!

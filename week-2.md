@@ -31,9 +31,9 @@ Vervolgens heb ik een templating engine geïnstalleerd: [pug](https://pugjs.org/
 
 ### Wat heb ik gedaan?
 
-Deze week moesten we opnieuw een paar hoofdstukken lezen, dus dat is het eerste wat ik heb gedaan. Vervolgens ben ik begonnen met het schrijven van een codeplan. Hierbij gaat het er om dat je weet wat je moet doet bij elke stap. Ik volg ook de [Progressive Enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement) methode, dus dat betekent dat zelfs de HTML functioneel moet zijn en kan werken zonder CSS/JavaScript.
+Deze week moesten we opnieuw een paar hoofdstukken lezen, dus dat is het eerste wat ik heb gedaan. Vervolgens ben ik begonnen met het schrijven van een codeplan. Hierbij gaat het er om dat je weet wat je moet doen bij elke stap. Ik volg ook de [Progressive Enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement) methode, dus dat betekent dat zelfs de HTML functioneel moet zijn en kan werken zonder CSS/JavaScript.
 
-### wat heb ik geleerd?
+### Wat heb ik geleerd?
 
 1. Dat het maken van een codeplan nuttig kan zijn en je een duidelijk beeld geeft over hoe je je code gaat schrijven.
 2. Ik heb mijn kennis over event handlers op kunnen frissen dankzij het lezen van hoofdstuk 15.

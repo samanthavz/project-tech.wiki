@@ -16,7 +16,7 @@ let dog = {
 dog.talk()
 ```
 
-In dit geval roep je de `talk()` functie aan die in een object staat. Omdat de console.log in de context van het object `dog` zit, refereert `his` dan ook naar dat object. `This.sound` zou je dus kunnen zien als `dog.sound`. In dit geval maakt het niet uit of je this of dog gebruikt, maar als je ingewikkelde code gaat schrijven kan je te maken krijgen met class inheritance. Dit betekent eigenlijk dat een stuk code wordt overgeschreven door een ander stuk code. Als je dan een specifieke context bindt aan code kan dat ervoor zorgen dat die code dus niet meer werkt, omdat je van context wisselt.
+In dit geval roep je de `talk()` functie aan die in een object staat. Omdat de console.log in de context van het object `dog` zit, refereert `this` dan ook naar dat object. `This.sound` zou je dus kunnen zien als `dog.sound`. In dit geval maakt het niet uit of je this of dog gebruikt, maar als je ingewikkelde code gaat schrijven kan je te maken krijgen met class inheritance. Dit betekent eigenlijk dat een stuk code wordt overgeschreven door een ander stuk code. Als je dan een specifieke context bindt aan code kan dat ervoor zorgen dat die code dus niet meer werkt, omdat je van context wisselt.
 
 ### Call
 

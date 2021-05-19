@@ -2,7 +2,7 @@
 
 Deployment in de software wereld betekent dat je een website of software toegankelijk voor gebruik maakt. Dit kan bijvoorbeeld het runnen van je website op een server zijn. Deployment bestaat uit meerdere stappen en processen die je moet volgen om je software toegankelijk te maken voor meerdere gebruikers. Denk aan software release, installatie, testen, performace bijhouden etc.
 
-Bij dit project praten we bij deployment over het online zetten van mijn app. Dit kan je op heel veel manieren doen. Je kan het via een van de duizenden(misschien wel meer) online services doen, of op een eigen server zetten. De laatste optie is natuurlijk meer advanced en vereist een extra computer, dus wij gaan het hosten via een online hosting service.
+Bij dit project praten we bij deployment over het online zetten van mijn app. Dit kan je op heel veel manieren doen. Je kan het via een van de duizenden (misschien wel meer) online services doen, of op een eigen server zetten. De laatste optie is natuurlijk meer advanced en vereist een extra computer, dus wij gaan het hosten via een online hosting service.
 
 <img src="./images/deployment.jpg" alt="hosting voorbeeld" width="500"/>
 

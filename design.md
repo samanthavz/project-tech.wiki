@@ -1,6 +1,6 @@
 # ✨ Design & Styling ✨
 
-Zoals bij [Ideas & Concept](https://github.com/samanthavz/project-tech/wiki/Concept) uitgelegd, ga ik de like knop vervangen voor een hondenbot. Dit heb ik zo gedaan, omdat ik als feedback kreeg dat ik van het tinder concept af moest stappen. Wanneer ik denk aan het leuk vinden van een hond denk ik gelijk aan dingen zoals aaien, eten geven, (!!) een bot geven etc. Omdat een bot een best duidelijk icoontje kan zijn m.b.t. een hond, heb ik daar voor gekozen. Als je een hond niet wilt liken, swipe je hem weg. Ik ga er vanuit dat deze interactie niet gelijk duidelijk is, dus is er ook een uitleg bij op de app.
+Zoals bij [Ideas & Concept](https://github.com/samanthavz/project-tech/wiki/Concept) uitgelegd, ga ik de like knop vervangen door een hondenbot. Dit heb ik zo gedaan, omdat ik als feedback kreeg dat ik van het tinder concept af moest stappen. Wanneer ik denk aan het leuk vinden van een hond denk ik gelijk aan dingen zoals aaien, eten geven, (!!) een bot geven etc. Omdat een bot een best duidelijk icoontje kan zijn m.b.t. een hond, heb ik daar voor gekozen. Als je een hond niet wilt liken, swipe je hem weg. Ik ga er vanuit dat deze interactie niet gelijk duidelijk is, dus is er ook een uitleg bij op de app.
 
 ## Het design
 
@@ -14,7 +14,7 @@ Hieronder zie je het design voor de app:
 
 ## Inspo
 
-Mijn inspiratie komt vooral van [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass). Ik zag dit een aantal keer langskomen op youtube en vond het een professionele maar toch speelse look hebben en dat is ook een beetje zoek voor mijn app. Voor het chat gedeelte ben ik vooral geinspireerd door het design van Tinder. Hoewel het hele concept geïnspireerd is door tinder, probeer ik het niet al te veel over te nemen.
+Mijn inspiratie komt vooral van [glassmorphism](https://dribbble.com/shots/14695232-Glassmorphism-trend-for-2021-glass). Ik zag dit een aantal keer langskomen op youtube en vond het een professionele maar toch speelse look hebben en dat is ook een beetje zoek voor mijn app. Voor het chat gedeelte ben ik vooral geïnspireerd door het design van Tinder. Hoewel het hele concept geïnspireerd is door tinder, probeer ik het niet al te veel over te nemen.
 
 <img src="./images/inspo.PNG" alt="picture of tinder design" width="600"/>
 
