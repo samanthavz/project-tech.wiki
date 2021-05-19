@@ -1,4 +1,4 @@
-Voordat ik aan mijn functionaliteit ga beginnen, ga ik eerst een codeplan schrijven. Hierin vertel ik hoe ik de code per stap ga opzetten. De uitleg wordt ook ondersteunt door afbeeldingen van code en/of designs.
+Voordat ik aan mijn functionaliteit ga beginnen, ga ik eerst een codeplan schrijven. Hierin vertel ik hoe ik de code per stap ga opzetten. De uitleg wordt ook ondersteund door afbeeldingen van code en/of designs.
 
 ## 🌱 Stap 1: HTML
 

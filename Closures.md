@@ -1,7 +1,7 @@
 # Wat is Closure?
 
 
-Closure is een JavaScript term die samenhangt met de vorige uitgelegde principes. Het houdt in dat een geneste functie toegang heeft tot variabelen in de buitenste functies, oftewel een via de scope chain. (Dit is ook weer een referentie naar de lexical scope genoemd in [scope](https://github.com/samanthavz/project-tech/wiki/Scope)). Een scope chain houdt in dat JavaScript binnen een context kijkt van locaal naar globaal. Deze buitenste functies kan je ook wel enclosing functies noemen. Dit betekent dus dat een closure je dus toegang geeft tot outer functies en worden pas aangemaakt zodra een functie wordt aangemaakt.
+Closure is een JavaScript term die samenhangt met de vorige uitgelegde principes. Het houdt in dat een nested functie toegang heeft tot variabelen in de buitenste functies, oftewel via de scope chain. (Dit is ook weer een referentie naar de lexical scope genoemd in [scope](https://github.com/samanthavz/project-tech/wiki/Scope)). Een scope chain houdt in dat JavaScript binnen een context kijkt van locaal naar globaal. Deze buitenste functies kan je ook wel enclosing functies noemen. Dit betekent dus dat een closure je toegang geeft tot outer functies en worden pas aangemaakt zodra een functie wordt aangemaakt.
 
 Een closure heeft drie scope chains:
 
@@ -27,7 +27,7 @@ function outer() {
 }
 ```
 
-```Outer``` is hierbij een enclosed function van ```inner()```. Inner function heeft hierbij zijn eigen scope net als de outer function, maar dankzij lexical scoping en closures heb je binnen de functie ```inner()``` toegang tot de outer functie ```outer()```. Dit klinkt allemaal heel simpel als je het principe [scope](https://github.com/samanthavz/project-tech/wiki/Scope) ook begrijpt. 
+```Outer()``` is hierbij een enclosed function van ```inner()```. Inner function heeft zijn eigen scope net als de outer function, maar dankzij lexical scoping en closures heb je binnen de functie ```inner()``` toegang tot de outer functie ```outer()```. Dit klinkt allemaal heel simpel als je het principe [scope](https://github.com/samanthavz/project-tech/wiki/Scope) ook begrijpt. 
 
 Het volgende voorbeeld legt closures met betrekking tot lexical environment goed uit:
 
@@ -47,7 +47,7 @@ console.log(add10(2)); // 12
 
 Hierbij is makeAdder een **function factory**. ```makeAdder(x)``` neemt een argument en returned een nieuwe functie. Die functie neemt ook een argument en returned de opsomming van x + y. makeAdder maakt dus een nieuwe functie aan die een waarde toevoegd aan zijn eigen argument. ```add5``` en ```add10``` zijn beide een closure van die functie, maar hebben beide een andere lexical environment. Bij ```add5``` is x = 5 en bij ```add10```is x = 10.
 
-Ik kan nog veel meer voorbeelden laten zien, maar het idee van een closure is duidelijk. Zeker als je ook naar scope kijkt zie je hoe closures daar bij betrokken zijn. Kort samengevat: closures zijn nested functies die toegang hebben de outer(buitenste) scopes.
+Ik kan nog veel meer voorbeelden laten zien, maar het idee van een closure is duidelijk. Zeker als je ook naar scope kijkt zie je hoe closures daarbij betrokken zijn. Kort samengevat: closures zijn nested functies die toegang hebben de outer(buitenste) scopes.
 
 ## Waarom zijn closures handig?
 

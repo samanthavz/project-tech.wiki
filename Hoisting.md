@@ -2,10 +2,10 @@
 
 Ik heb het hiervoor al over execution context gehad. Wanneer je JavaScript schrijft, wordt er een global execution context gemaakt door de JavaScript engine. Meer over execution context kan je vinden bij [context](https://github.com/samanthavz/project-tech/wiki/Context). Execution context bestaat uit twee delen: creation en execution. Bij het eerste deel worden alle variabelen en functie declaraties die jij hebt aangemaakt helemaal bovenin je script geplaatst. Hierbij spreken we van **hoisting**.
 
-Hierbij moet je ook kijken naar de scope. Maakt niet uit waar je een functie of variabele declareert, ze zullen altijd bovenaan **hun** scope terecht komen. Dit geldt voor globale en locale scopes.
+Hierbij moet je ook kijken naar de scope. Maakt niet uit waar je een functie of variabele declareert, ze zullen altijd bovenaan terecht komen. Dit geldt voor globale en locale scopes.
 
-Aangezien alle variabelen en functie declaraties naar boven worden gehaald, is het belangrijk om te weten dat JavaScript eerst een variabele declareert en dan pas initialiseert. Het declareren van die variabelen en functies is dan ook het eerste wat er gebeurt voordat de rest van de code uitgevoert wordt. 
-Daarnaast kan het ook gebeuren dat je een **undeclared** variabele hebt. Deze variabelen bestaan niet totdat de bijbehorende code uitgevoert wordt. Undeclared variabelen zijn daardoor altijd globale variabelen (maakt niet uit in welke scope ze staan). Zie hieronder een voorbeeld:
+Aangezien alle variabelen en functie declaraties naar boven worden gehaald, is het belangrijk om te weten dat JavaScript eerst een variabele declareert en dan pas initialiseert. Het declareren van die variabelen en functies is dan ook het eerste wat er gebeurd voordat de rest van de code uitgevoert wordt. 
+Daarnaast kan het ook gebeuren dat je een **undeclared** variabele hebt. Deze variabelen bestaan niet totdat de bijbehorende code uitgevoerd wordt. Undeclared variabelen zijn daardoor altijd globale variabelen (maakt niet uit in welke scope ze staan). Zie hieronder een voorbeeld:
 
 ```js
 function hoist() {
@@ -74,18 +74,20 @@ var test2 = function() {
 }
 ```
 
-Zie het bovenste voorbeeld. Hoewel dit voorbeeld erg op het vorige voorbeeld lijkt, is er toch iets veranderd. Hierbij is de test1 functie van het vorige voorbeeld omgezet naar een **function expression**. Dit komt doordat de functie nu in de variabele ```test2``` staat. De ```console.log``` zal een error aangeven, want ```test2``` is geen functie meer. Waarom is dat dan? Omdat zoals eerder uitgelegd: een variabele wordt door hoisting naar boven gehaald in het script. Daar staat hij opgeslagen in de *memory* als undefined. Hij bestaat dus wel, maar heeft nog geen waarde. Deze waarde (de functie) voeg je pas toe **na**dat je hem probeert aan te roepen. Vandaar de error.
+Zie het bovenste voorbeeld. Hoewel dit voorbeeld erg op het vorige voorbeeld lijkt, is er toch iets veranderd. Hierbij is de test1 functie van het vorige voorbeeld omgezet naar een **function expression**. Dit komt doordat de functie nu in de variabele ```test2``` staat. De ```console.log``` zal een error aangeven, want ```test2``` is geen functie meer. Waarom is dat dan? 
+
+Omdat zoals eerder uitgelegd: een variabele wordt door hoisting naar boven gehaald in het script. Daar staat hij opgeslagen in de *memory* als undefined. Hij bestaat dus wel, maar heeft nog geen waarde. Deze waarde (de functie) voeg je pas toe **nadat** je hem probeert aan te roepen. Vandaar de error.
 
 <img src="./images/hoisting.png" alt="example of hoisting" width="400px">
 
-Dit zal ook hetzelfde gelden voor arrow functies. Dus stel je zou het volgende schrijven, dan ga je dezelfde error krijgen als hierboven:
+Dit zal ook hetzelfde gelden voor arrow functies. Dus stel je zou het volgende schrijven ipv de vorige ```function```, dan ga je dezelfde error krijgen als hierboven:
 ```js
 var test = (a) => console.log(a);
 ```
 
 ## Strict mode
 
-Het is handig om je variabelen te declareren voordat je ze gebruikt. Dit kan veel verwarring en moeilijkheden veroorzaken. Sinds [es5](https://www.w3schools.com/js/js_es5.asp) kan je gebruik maken van strict-mode. Als je script-mode aanzet, gaat JavaScript het niet leuk vinden als je een variabele gebruikt voordat die is gedeclareerd. Je kan strict makkelijk aanzetten door het volgende stukje code in je file of functie te zetten:
+Het is handig om je variabelen te declareren voordat je ze gebruikt. Dit kan veel verwarring en moeilijkheden veroorzaken. Sinds [es5](https://www.w3schools.com/js/js_es5.asp) kan je gebruik maken van strict-mode. Als je strict-mode aanzet, gaat JavaScript het niet leuk vinden als je een variabele gebruikt voordat die is gedeclareerd. Je kan strict makkelijk aanzetten door het volgende stukje code in je file of functie te zetten:
 
 ```js
 "use strict";
