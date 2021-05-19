@@ -20,6 +20,8 @@
 - [Progressive Enhancement](https://github.com/samanthavz/project-tech/wiki/Progressive-Enhancement)
 - [Scope](https://github.com/samanthavz/project-tech/wiki/Scope)
 - [Context](https://github.com/samanthavz/project-tech/wiki/Context)
+- [Hoisting](https://github.com/samanthavz/project-tech/wiki/Hoisting)
+- [Closures](https://github.com/samanthavz/project-tech/wiki/Closures)
 
 ## Configuration
 

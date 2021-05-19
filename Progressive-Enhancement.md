@@ -22,7 +22,7 @@ Aangezien een van de leerdoelen van dit blok progressive enhancement is, heb ik 
 
 <img src="./images/html.png" alt="html only website" width="330"/>
 <img src="./images/codeplan7.PNG" alt="html+css website" width="400"/>
-<img src="./images/js.png" alt="html+css+js website" width="400"/>
+<img src="./images/js.gif" alt="html+css+js website" width="410"/>
 
 ---
 

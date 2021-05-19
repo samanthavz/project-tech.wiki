@@ -11,11 +11,19 @@ We gaan beginnen met de basis: HTML. Ik laat in een schets hieronder zien hoe di
 
 ### Afbeeldingen van geschreven code:
 
-#### Template.pug, gebruikt als template voor home en matches. Er staat een include naar een js file, maar die wordt niet gebruikt (alvast ingezet om te testen of het linken werkt):
+Hier zie je mijn website met alleen HTML. Het ziet er misschien niet mooi uit, maar het werkt!
+
+<img src="./images/html.png" alt="website with html only" width="300"/>
+
+---
+
+Template.pug gebruikt als template voor home en matches. Er staat een include naar een js file, maar die wordt niet gebruikt (alvast ingezet om te testen of het linken werkt):
 
 <img src="./images/codeplan5.PNG" alt="code van template.pug"/>
 
-#### Home.pug en Matches.pug:
+---
+
+Home.pug en Matches.pug:
 
 <img src="./images/codeplan4.PNG" alt="code van home.pug"/>
 <img src="./images/codeplan3.PNG" alt="code van matches.pug"/>
@@ -56,11 +64,10 @@ Ik heb ervoor gekozen om de navigatie balk iets aan te passen, want ik vond de c
 
 ## 🌳 Stap 3: JavaScript
 
-Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScript, is het natuurlijk veel leuker om het botje naar een hond te slepen ipv er alleen op te klikken. Als je een hond wilt disliken, moet je het kaartje ook kunnen wegslepen. Dit soort details zal ik toe gaan voegen met JavaScript. Dit zal ik gaan doen met behulp van event handlers. Ik ga er vanuit dat deze code al lang voor mij is geschreven, dus ik ga hiervoor ook op zoek naar een drag and drop package.
+Last but not least... JavaScript! Hoewel de app zou moeten werken zonder JavaScript, is het natuurlijk veel leuker om het botje naar een hond te slepen ipv er alleen op te klikken. Als je een hond wilt disliken, moet je het kaartje ook kunnen wegslepen. Daarnaast moet er een pop-up komen met tips en misschien wel een zoekbalk. Dit soort details zal ik toe gaan voegen met JavaScript. Dit zal ik gaan doen met behulp van event handlers, for loops met filters voor een zoekbalk en ben ik van plan te gaan kijken naar libraries. Hieronder zie je een gifje van mijn werkende JavaScript(nog zonder drag and drop helaas):
 
-<!-- TODO: flowchart, foto's van js laten zien -->
 
-<img src="./images/codeplan6.PNG" alt="drag and drop" height="400"/>
+<img src="./images/js.gif" alt="gif of my app with js" height="500"/>
 
 ### Bronvermelding
 
