@@ -20,9 +20,9 @@ Als jij veel bezoekers op jouw website krijgt, krijg je dan ook te maken met vee
 
 Aangezien een van de leerdoelen van dit blok progressive enhancement is, heb ik het ook bij mijn app toegepast (naast dat het ook gewoon handig is om te doen). Hieronder zie je de homepage. Bij foto 1 maak ik alleen gebruik van HTML. Bij foto 2 heb ik CSS toegevoegd en bij foto 3 JavaScript. Goed om te weten: bij elke stap werkt de feature nogsteeds, dus zelfs met alleen html kan je vrolijk doorswipen (alleen ziet het er niet heel mooi uit).
 
-<img src="./images/html.png" alt="html only website" width="330"/>
-<img src="./images/codeplan7.PNG" alt="html+css website" width="400"/>
-<img src="./images/js.gif" alt="html+css+js website" width="410"/>
+<img src="./images/html.png" alt="html only website" width="330">
+<img src="./images/codeplan7.PNG" alt="html+css website" width="400">
+<img src="./images/js.gif" alt="html+css+js website" width="410">
 
 ---
 

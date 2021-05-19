@@ -13,6 +13,8 @@ Er zijn meerdere scopes:
 - Module scope
 - Block scope
 
+<img src="./images/scope2.png" alt="html+css+js website" width="300">
+
 #### Global scope
 
 Zoals hierboven genoemd, is een global scope de buitenste scope (oftwel de app zelf). Elke variabele die niet binnen een function of block scope staat, staat in de global scope. Zo heb je dus altijd toegang tot deze variabelen. Zie hier een voorbeeld van een global scope:
