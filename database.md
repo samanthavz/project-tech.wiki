@@ -2,17 +2,19 @@
 
 Een database is een georganiseerde collectie van vaak veel gegevens. Deze database staat op een computer en is vanuit daar ook toegankelijk. Zo kan je die gegevens bijvoorbeeld archiveren of juist verwijderen/aanpassen via een app. Denk bijvoorbeeld aan alle accounts voor facebook. De gegevens van die accounts staan allemaal opgeslagen in een grote database, die natuurlijk beveiligd is. Dit is erg belangrijk, want je wilt niet dat zomaar iedereen bij die gegevens kan.
 
-Voor mijn app maak ik ook gebruik van een database. Hierin sla ik data op die ik vervolgens ophaal en gebruik in de code. Aangezien mijn database ook beveiligd is en niet toegankelijk voor iedereen, leg ik hier de structuur uit. Zo kan iedereen dit nadoen en zijn eigen database voor deze app maken.
+Voor mijn app maak ik ook gebruik van een database. Hierin sla ik data op die ik vervolgens ophaal en gebruik in de code. Aangezien mijn database ook beveiligd en niet toegankelijk voor iedereen is, leg ik hier de structuur uit. Zo kan iedereen dit na doen en zijn eigen database voor deze app maken.
 
 ## Mijn database
 
-Ik maak voor mijn database gebruik van [MongoDB](https://www.mongodb.com/). Dit is een databank platform waarin je makkelijk je data in de cloud kan zetten. Dit betekent dat vanuit meerdere plekken toegankelijk is, want het is niet lokaal opgeslagen. MongoDB werd vanuit school aangeraden, dus ik heb daarom ook niet naar andere platforms gekeken of hier onderzoek naar gedaan. Daarnaast was MongoDB alsnog erg makkelijk te gebruiken. 
+Ik maak voor mijn database gebruik van [MongoDB](https://www.mongodb.com/). Dit is een databank platform waarin je makkelijk je data in de cloud kan zetten. Dit betekent dat het vanuit meerdere plekken toegankelijk is, want het is niet lokaal opgeslagen. MongoDB werd vanuit school aangeraden, dus ik heb daarom ook niet naar andere platforms gekeken of hier onderzoek naar gedaan. Daarnaast was MongoDB alsnog erg makkelijk te gebruiken. 
 
 Aangezien dit de eerste keer is dat ik met een database werk, is hij niet al te complex. Hij bestaat uit twee collecties: *Doggos* en *Users*. Deze twee collecties roep ik, naast de database, ook aan in mijn code. In *Doggos* staat alle informatie van de accounts van de honden. *Users* bestaat nu nog uit maar één user. Dit is omdat ik geen inlog feature heb uitgewerkt, maar een like feature. Mijn focus ligt dus vooral op de *Doggo* collectie. Hieronder zie je een diagram van de structuur.
 
 <img src="./images/database.png" alt="database diagram" width="600px">
 
-Zoals je ziet maak ik dus gebruik van MongoDB, of beter gezegd: MongoDB Compass. Dit is een app die ik via mongoDB geïnstalleerd heb. Via deze app voeg maak ik collecties aan en ik al mijn data toe. Het geeft mij daarnaast ook een makkelijk overzicht van mijn database. Het is erg simpel om dit na te doen:
+---
+
+Zoals je ziet maak ik dus gebruik van MongoDB, of beter gezegd: MongoDB Compass. Dit is een app die ik via mongoDB geïnstalleerd heb. Via deze app maak ik collecties aan en voeg ik al mijn data toe. Het geeft mij daarnaast ook een makkelijk overzicht van mijn database. Het is erg simpel om dit na te doen:
 
 1. Maak een mongoDB account aan
 2. Maak een organization aan
@@ -62,7 +64,7 @@ Met deze informatie kan je makkelijk zelf mijn database namaken. Volg de volgend
 3. Maak een nieuwe database aan genaamd: DoggoSwipe
 4. Maak binnen DoggoSwipe twee nieuwe collecties aan: Doggos en Users
 5. Ga naar die collecties en druk op *ADD DATA*
-6. Importeer een JSON bestand met dezelfde inhoud als hierboven uitgelegd.
+6. Importeer een JSON bestand met dezelfde inhoud als hierboven uitgelegd
 
 ### Bronvermelding
 

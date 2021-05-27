@@ -35,7 +35,7 @@
 ## Server-side
 
 - [Templating engine](https://github.com/samanthavz/project-tech/wiki/Templating)
-- [Database structure]()
+- [Database structure](https://github.com/samanthavz/project-tech/wiki/database)
 
 ## Client-side
 
