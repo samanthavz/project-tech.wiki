@@ -37,9 +37,5 @@
 - [Templating engine](https://github.com/samanthavz/project-tech/wiki/Templating)
 - [Database structure](https://github.com/samanthavz/project-tech/wiki/database)
 
-## Client-side
-
-- [JavaScript concepts]()
-- [Component]()
 
 
